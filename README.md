@@ -1,4 +1,4 @@
-# Nova Chat: A Private AI Companion for Windows
+# Nova Chat: A Private AI Companion for Windows (and Mac)
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6?logo=windows)
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet)
@@ -8,7 +8,9 @@
 
 **Nova Chat is a desktop AI companion that runs on your own PC.** It lives in the system tray and sits as a translucent panel at the top of your screen. It can listen and reply hands-free, and you can keep it out of screen shares and recordings.
 
-It is built with **C# / Windows Forms on .NET 10**. By default it runs [Gemma 4 E4B Uncensored (HauhauCS, Aggressive)](https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive) through [llama.cpp](https://github.com/ggml-org/llama.cpp), and it transcribes speech with [Whisper](https://github.com/ggml-org/whisper.cpp), also on your PC. You don't need a cloud account, an API key, or a separate model install, and the app has no telemetry. To use a hosted model, you can switch to any OpenAI-compatible API in the Settings window.
+This repository holds both apps: the Windows app (**C# / Windows Forms on .NET 10**, described here) and the Mac app in [`NovaChat.Mac/`](NovaChat.Mac/README.md) (Avalonia), which share their settings, chats, model client and documents in `NovaChat.Core/`. The two are released and versioned separately, with `win-v` and `mac-v` tags.
+
+The Windows app is built with **C# / Windows Forms on .NET 10**. By default it runs [Gemma 4 E4B Uncensored (HauhauCS, Aggressive)](https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive) through [llama.cpp](https://github.com/ggml-org/llama.cpp), and it transcribes speech with [Whisper](https://github.com/ggml-org/whisper.cpp), also on your PC. You don't need a cloud account, an API key, or a separate model install, and the app has no telemetry. To use a hosted model, you can switch to any OpenAI-compatible API in the Settings window.
 
 | | |
 |---|---|
@@ -47,6 +49,17 @@ It is built with **C# / Windows Forms on .NET 10**. By default it runs [Gemma 4 
 ---
 
 ## What's New
+
+### v1.4.3
+
+| Area | What changed |
+|---|---|
+| **Microphone button** | In **Speech**, the microphone button turns listening on and off without changing the input mode; the text box shows while it is off. It is hidden in **Typing**. Whether it was on is remembered for the next launch. |
+| **Speech only** | A new input mode with no text box, only the microphone. Everything said while it listens is sent as one message when you turn it off. |
+| **Microphone shortcut** | **Ctrl+Alt+M** in any app turns the microphone on and off. Change it in **Settings → Shortcut**. In Typing the keys reach the app as usual. |
+| **Speech model and custom words** | **Settings → Input** picks a Small, Medium or Large speech model, and lists names and terms for Whisper to spell correctly. |
+| **More accurate speech** | The default model is now Small (about 190 MB). Whisper weighs several wordings, microphone sound is cleaned up and levelled, automatic language no longer flips on short phrases, and unsure guesses are dropped. |
+| **Shortcut check** | **Settings** asks you to give each shortcut its own key. |
 
 ### v1.4.2
 
@@ -141,8 +154,12 @@ It is built with **C# / Windows Forms on .NET 10**. By default it runs [Gemma 4 
 - **Listen to a microphone:** transcribes your own voice, or any input device you choose.
 - Only speech is transcribed. A voice activity detector skips music, game sound, and silence. Whisper's sound tags such as `[Music]` and `(laughs)` are removed.
 - Each phrase is sent **automatically** when the speaker pauses. Phrases heard while a reply is streaming wait and are sent together when the reply finishes.
+- Three input modes: **Typing** (the microphone button is hidden), **Speech** (the microphone button turns listening on and off, and the text box shows while it is off), and **Speech only** (no text box, only the microphone). In **Speech only**, everything said while the microphone is on is sent as one message when you turn it off.
+- Turn listening on and off with the microphone button, **Ctrl+Alt+M** in any app (changeable in **Settings → Shortcut**), or **Listen to…** in the tray menu. Nova Chat remembers whether it was on the next time it opens.
+- Choose a **Small**, **Medium**, or **Large** speech model, and list **custom words** (names and terms) for Whisper to spell the way you wrote them.
+- Accuracy: Whisper weighs several wordings of each phrase, a microphone's rumble is filtered and quiet phrases are levelled, automatic language keeps the last language it was sure of, and guesses Whisper was unsure of are dropped.
 - If you listen to the Windows default device, the app switches automatically when the default changes, and it recovers by itself if a device drops out.
-- The Whisper `base` model (about 140 MB) is downloaded the first time speech input is turned on. It runs on the CPU.
+- The Whisper **Small** model (about 190 MB) is downloaded the first time speech input is turned on; **Medium** (about 540 MB) and **Large** (about 575 MB) are downloaded when chosen. It runs on the CPU, so bigger models take longer to type each phrase.
 
 ### Hidden from screen sharing
 - Uses Windows' `WDA_EXCLUDEFROMCAPTURE` display affinity. The windows still show on your monitor but are left out of the captured image. This covers apps that capture through Windows' capture APIs, such as browsers (Google Meet), Zoom, Teams, Discord, OBS, AnyDesk, TeamViewer, and the Snipping Tool.
@@ -182,7 +199,7 @@ It is built with **C# / Windows Forms on .NET 10**. By default it runs [Gemma 4 
 | SDK | [.NET 10 SDK](https://dotnet.microsoft.com/download) (to build) |
 | Architecture | x64. The voice detector ships a native DLL for each platform, so the project targets x64. |
 | llama.cpp | **Installed automatically on first run.** If it's already installed (on `PATH`, by winget, or next to the app), the app finds it and uses it. |
-| Disk | About 5 GB for the Q4_K_M model, plus about 140 MB for the speech model |
+| Disk | About 5 GB for the Q4_K_M model, plus about 190 MB for the Small speech model (540 MB Medium, 575 MB Large) |
 | RAM / VRAM | About 8 GB of RAM is enough for CPU inference. A GPU with 6 GB or more of VRAM is much faster (`-ngl 99` puts all layers on the GPU). |
 | Audio (optional) | Any output device for **Listen to PC audio**, or a microphone |
 | Internet | Only for the first-time setup and the one-time speech model download. Not needed with a local model after that. |
@@ -208,7 +225,7 @@ cd ai-companion-win-app
 dotnet run --project WinFormsApp1/WinFormsApp1.csproj
 ```
 
-You can also open `WinFormsApp1.slnx` in Visual Studio and press **F5**.
+You can also open `NovaChat.slnx` in Visual Studio and press **F5**. It holds the Windows app and the shared `NovaChat.Core`, so F5 always runs the Windows app. The Mac app runs from VS Code on a Mac: see [`NovaChat.Mac/README.md`](NovaChat.Mac/README.md).
 
 On the first launch, the [first-time setup](#first-time-setup) window installs everything else. Nova Chat then appears at the top of the screen, and its icon appears in the notification area.
 
@@ -260,7 +277,7 @@ When every item shows ✔, the window closes. The app then starts `llama-server 
 1. When the tray tooltip shows `Nova Chat • Responder online`, the model is ready.
 2. Type in the input box, then press **Enter** or click **➤**. The box grows to show up to six lines.
 3. The reply streams into a **Responder** bubble.
-4. Click **🎤** to start or stop listening for speech. While speech input is on, the text box and **➤** are hidden, since each phrase is sent on its own, and the red **🎤** moves to the top left of the window (the bottom left when the window is at the bottom of the screen) with **Listening...** beside it (**Starting to listen...** while it gets ready, or **Not listening** if it couldn't start). Click it again to go back to typing.
+4. Click **🎤** (or press **Ctrl+Alt+M**) to turn listening on or off. It is hidden while **Settings → Input** is **Typing**. While the microphone is on, the text box and **➤** are hidden, since each phrase is sent on its own, and the red **🎤** moves to the top left of the window (the bottom left when the window is at the bottom of the screen) with **Listening...** beside it (**Starting to listen...** while it gets ready, or **Not listening** if it couldn't start). Click it again to turn it off; in **Speech** the text box comes back, and in **Speech only** whatever was heard is sent as one message and the status reads **Microphone off**.
 
 | Key | Action |
 |---|---|
@@ -269,6 +286,7 @@ When every item shows ✔, the window closes. The app then starts `llama-server 
 | **Alt** (tap) | Turn click-through on or off, from any app (the shortcut can be changed) |
 | **Shift+Up** | Step to the previous reply in the current chat (the shortcut can be changed) |
 | **Shift+Down** | Step to the next reply in the current chat (the shortcut can be changed) |
+| **Ctrl+Alt+M** | Turn the microphone on or off in **Speech** and **Speech only**, from any app (the shortcut can be changed). In **Typing** the keys reach the app as usual. |
 | **Alt + F4** | Close Nova Chat (this also stops `llama-server`) |
 
 The line under the input box shows a keyboard hint, the speech status, or a click-through notice. The screen-sharing status dot is at its right end.
@@ -284,7 +302,7 @@ Left-click the tray icon to bring the chat window to the front. Right-click it f
 | **Always on top** | Keeps the window above other windows |
 | **Click-through** | Lets clicks pass through the window. The menu shows the current shortcut. |
 | **Hide from screen sharing** | Keeps every Nova Chat window out of screen shares, screenshots, and recordings |
-| **Listen to PC audio** / **Listen to microphone** | Turns speech input on or off. The label shows which source is selected. |
+| **Listen to PC audio** / **Listen to microphone** | Turns the microphone on or off, the same as the 🎤 button and its shortcut. The label shows which source is selected. Greyed out in **Typing**. |
 | **Markdown formatting** | Ticked, replies are drawn formatted from their Markdown, and the AI is asked to use Markdown. Unticked, replies are shown as plain text, exactly as written, and the AI is asked not to use Markdown. The reply on screen switches at once, even while it is streaming; the AI gets the new instruction with your next message. |
 | **Settings...** | Opens the Settings window |
 | **Exit** | Closes the app and stops `llama-server` if the app started it |
@@ -304,8 +322,8 @@ Open **Settings...** from the tray menu. The window opens just below the chat wi
 | **AI model** | **On this PC:** **Install** whatever is missing, switch models by pasting a new GGUF **download URL** (for example `https://huggingface.co/<owner>/<repo>/resolve/main/<file>.gguf`), **Use a model file...** already on this PC, or **Delete model** to free space. <br>**Online API:** pick a service (OpenAI, Anthropic (Claude), Google Gemini, OpenRouter, Groq, or **Other**), then enter the base URL, API key, and model ID. This is the **base model**, which writes the reply you see. <br>**More models (optional):** add up to 6 models (7 in total with the base), each **On this PC** (an OpenAI-compatible server such as Ollama, LM Studio, or llama-server, by base URL and model ID) or an **Online API**, with optional instructions of their own. Your message goes to the last model added first; each passes its reply to the model added before it, and the first one added hands it to the base model. **Mode** chooses what each model is given: your message plus the previous reply, or the previous reply only. **Edit** puts a model back in the fields to change it, and **Remove** takes it out. | Installing, changing, and deleting the model happen immediately. The provider, API fields, and added models apply on **Save**; a changed provider or API makes the chat reconnect. |
 | **Appearance** | **Font** (any font installed on the PC) and **Font style** (**Bold**, **Italic**, and **Underline**, each on or off) for all the text in the chat window, **Text size** (9 to 24 pt), **Responder bubble width** (50% to 100% of the message area inside the window's padding; longer replies wrap at this width), **Window opacity**, **Chat bubble opacity**, and **Input box opacity** (10% to 100%), plus **Reset to defaults** | Previewed live. **Save** keeps the changes and **Cancel** restores the previous values. |
 | **Position** | **Chat window:** **Fixed** at **Top**, **Center**, or **Bottom**, or **Dynamic**. **Reply bubble:** **Fixed** on the **Left**, in the **Center**, or on the **Right**, or **Dynamic**. Dynamic moves the window or the reply away from your clicks, but only while click-through is on; with it off they stay where they are, so they don't jump away when you click the chat. The alignments can only be chosen with **Fixed**, and choosing **Fixed** again puts it back at its alignment. | **Save** |
-| **Input** | **Typing** or **Speech**. For speech, choose **Listen to** (sound playing on this PC, or a microphone), the device (the Windows default, or a specific device), and the **language** (detect automatically, English, Filipino, Spanish, Portuguese, French, German, Japanese, Korean, Chinese, Hindi, or Indonesian). | **Save**. Saving again also retries speech input if it failed to start. |
-| **Shortcut** | The click-through shortcut and the two reply-navigation shortcuts (**Previous reply** and **Next reply**). Each can be **Alt**, **Ctrl**, or **Shift** tapped on its own, a key combined with Ctrl, Alt, or Shift (such as `Shift+Up`), or a function key (such as `F8`). **Backspace** removes a shortcut. Defaults: **Alt** for click-through, **Shift+Up** / **Shift+Down** for navigation. | **Save** |
+| **Input** | **Typing**, **Speech**, or **Speech only**. For the speech modes, choose **Listen to** (sound playing on this PC, or a microphone), the device (the Windows default, or a specific device), the **language** (detect automatically, English, Filipino, Spanish, Portuguese, French, German, Japanese, Korean, Chinese, Hindi, or Indonesian), the **Speech model** (Small, Medium, or Large), and **Custom words** (names and terms that get misheard, separated by commas). | **Save**. Saving again also retries speech input if it failed to start. |
+| **Shortcut** | The click-through shortcut, the show / hide shortcut, the two reply-navigation shortcuts (**Previous reply** and **Next reply**), and the **Microphone shortcut** (default **Ctrl+Alt+M**). Two shortcuts can't share a key; **Save** asks you to change one. Each can be **Alt**, **Ctrl**, or **Shift** tapped on its own, a key combined with Ctrl, Alt, or Shift (such as `Shift+Up`), or a function key (such as `F8`). **Backspace** removes a shortcut. Defaults: **Alt** for click-through, **Shift+Up** / **Shift+Down** for navigation. | **Save** |
 | **Instructions** | Write your own **instructions** for the base model, or choose **Use the default instructions**. Models added under **More models** use their own instructions instead. Add or remove **source** files, which every model gets (the added models and the base model), and see each file's status and the total character count. | **Save** |
 
 Deleting the model asks for confirmation first. If the app started `llama-server`, it stops the server, then deletes the model file and any partial download.
@@ -388,13 +406,15 @@ Choices you make in the app (provider, API, model file, appearance, always on to
 | `Appearance.Bold` / `Italic` / `Underline` | `true` / `false` / `false` | The style of all the text in the chat window. If a font doesn't come in a style (some script fonts are italic only), its nearest style is used. |
 | `Appearance.ResponderBubbleWidth` | `70` | The widest the Responder's bubble may grow before its text wraps, as a percentage (50 to 100) of the message area inside the window's padding. Short replies keep a smaller bubble. |
 | `Appearance.WindowOpacity` / `BubbleOpacity` / `InputBoxOpacity` | `40` / `60` / `60` | Opacity percentages (10 to 100) |
-| `InputMode` | `Typing` | `Typing` or `Speech` |
+| `MicrophoneShortcut` | `Ctrl+Alt+M` | Global shortcut that turns the microphone on and off in the speech input modes |
+| `InputMode` | `Typing` | `Typing`, `Speech` (the microphone button turns listening on and off), or `SpeechOnly` (no text box; what is said is sent when the microphone is turned off) |
+| `MicrophoneOn` | `true` | Whether listening is on in the speech input modes. It follows the microphone button and is remembered. |
 | `Speech.Source` | `PcAudio` | `PcAudio` (what plays through an output) or `Microphone` |
 | `Speech.DeviceId` / `Speech.DeviceName` | `null` | A specific Windows audio device. `null` follows the Windows default. |
 | `Speech.Language` | `auto` | A Whisper language code (`en`, `tl`, `ja`, ...), or `auto` to detect the language of each phrase |
 | `Speech.ModelDirectory` | `%LOCALAPPDATA%\NovaChat\models` | Folder for the Whisper model |
-| `Speech.ModelFileName` | `ggml-base.bin` | `ggml-small.bin` is more accurate but about three times larger and slower. The `.en` models only understand English. |
-| `Speech.ModelDownloadUrl` | `huggingface.co/ggerganov/whisper.cpp/.../ggml-base.bin` | Where the speech model is downloaded from |
+| `Speech.Model` | `Small` | `Small` (`ggml-small-q5_1.bin`, about 190 MB), `Medium` (`ggml-medium-q5_0.bin`, about 540 MB), or `Large` (`ggml-large-v3-turbo-q5_0.bin`, about 575 MB). Bigger models mishear less but take longer to type each phrase. They are downloaded from `huggingface.co/ggerganov/whisper.cpp` the first time they are used. |
+| `Speech.CustomWords` | empty | Names and terms Whisper should spell correctly, separated by commas (up to 300 characters). They are given to Whisper as a hint. |
 | `Speech.DisplaySize` | `about 140 MB` | Download size shown in Settings |
 
 ### Choosing a different quantization
@@ -437,7 +457,23 @@ When `AutoStart` is `false`, the setup window is never shown, because the extern
 ai-companion-win-app/
 ├── README.md
 ├── .gitignore                     # ignores bin/, obj/, .vs/, *.user, *.gguf
-├── WinFormsApp1.slnx
+├── NovaChat.slnx                  # Visual Studio on Windows: the Windows app and NovaChat.Core. F5 runs the Windows app
+├── NovaChat.All.slnx              # Everything, including the Mac app; for building it all at once
+├── NovaChat.Core/                 # net10.0, no UI and no OS APIs: what both apps share
+│   ├── LlmSettings.cs             # Settings classes; loads appsettings.json + usersettings.json
+│   ├── AppPaths.cs                # Where the files live on Windows and on a Mac
+│   ├── LocalLlmClient.cs          # OpenAI-compatible streaming client, with the chain models
+│   ├── AiInstructions.cs          # Builds the system prompt from the instructions and sources
+│   ├── LlamaServerManager.cs      # Starts, health-checks, and stops llama-server
+│   ├── LlamaRuntime*.cs           # Finds llama-server; installs it with winget (Windows), Homebrew (Mac) or from GitHub
+│   ├── Activity*.cs               # Activity records on disk, the digest, and detecting activity questions
+│   ├── SpeechEngine.cs            # Speech to text: resampling, phrases, language choice, Whisper. Each app supplies the capture and the voice detector
+│   ├── DocumentText.cs            # Extracts text from PDF, Office, OpenDocument, HTML, and plain text
+│   ├── ChatStore.cs               # ChatSession model; one JSON file per chat
+│   ├── FileDownloader.cs          # Resumable HTTP downloader with progress reports
+│   └── ChatTurn.cs                # One message sent to the model
+├── NovaChat.Mac/                  # The macOS app: Avalonia on net10.0, with its own README, CHANGELOG
+│                                  # and build-macos-app.sh. Built by macos-dmg.yml, on a Mac.
 └── WinFormsApp1/
     ├── WinFormsApp1.csproj        # net10.0-windows, x64; NAudio.Wasapi, Whisper.net, WebRtcVadSharp, PdfPig, Markdig
     ├── appsettings.json           # Model, server, and default settings
@@ -451,19 +487,11 @@ ai-companion-win-app/
     ├── Form1.ScreenShare.cs               # Hide-from-sharing toggle and the green/red status dot
     ├── Form1.Position.cs                  # The window's and the reply's alignment, and Dynamic positioning
     │
-    ├── LlmSettings.cs             # Settings classes; loads appsettings.json + usersettings.json; DPAPI
     ├── LlmOptionsForm.cs          # Settings window: AI model, Appearance, Position, Input, Shortcut, Instructions
     ├── SetupForm.cs               # First-time setup window (installs llama.cpp and the model)
     ├── ChatsForm.cs               # Manage chats window (open, rename, delete)
     │
-    ├── LocalLlmClient.cs          # OpenAI-compatible streaming client for /chat/completions
-    ├── LlamaServerManager.cs      # Starts, health-checks, and stops llama-server
-    ├── LlamaRuntime.cs            # Finds llama-server.exe; installs it with winget or from GitHub, plus the VC++ runtime
-    ├── FileDownloader.cs          # Resumable HTTP downloader with progress reports
-    ├── AiInstructions.cs          # Builds the system prompt from the instructions and sources
-    ├── DocumentText.cs            # Extracts text from PDF, Office, OpenDocument, HTML, and plain text
-    ├── ChatStore.cs               # ChatSession model; one JSON file per chat
-    ├── SpeechListener.cs          # WASAPI capture → 16 kHz mono → WebRTC VAD → Whisper
+    ├── SpeechListener.cs          # WASAPI capture → mono → SpeechEngine (NovaChat.Core), with the WebRTC voice detector
     ├── ScreenShareHiding.cs       # Display affinity for every top-level window the app creates
     ├── Shortcuts.cs               # Shortcut parsing, the global keyboard hook, and the shortcut picker box
     ├── ClickWatcher.cs            # Global mouse hook for Dynamic positioning, installed only while it is needed
@@ -481,13 +509,13 @@ ai-companion-win-app/
 | Type | Responsibility |
 |---|---|
 | `Form1` | Owns the tray icon and overlays. Connects to the model, sends messages, streams replies, and shows status. Split into partial classes for chats, speech, and screen sharing. |
-| `LlmSettings` and nested settings | Settings from `appsettings.json` with per-user overrides from `usersettings.json`. The API key is protected with DPAPI. Appearance values are clamped to valid ranges. |
+| `LlmSettings` and nested settings (`NovaChat.Core`) | Settings from `appsettings.json` with per-user overrides from `usersettings.json`, shared with the Mac app. On Windows the API key is protected with DPAPI. Appearance values are clamped to valid ranges. A settings file the Mac app wrote is read too. |
 | `LocalLlmClient` | `IsReadyAsync()` checks `GET /models`. `StreamChatAsync()` sends `POST /chat/completions` with `stream: true` and reads the SSE response. `CleanOutput()` removes Gemma's thinking blocks. |
-| `LlamaServerManager` | `EnsureRunningAsync()` uses a running server if one exists, or starts `llama-server` and waits for it to load. `Dispose()` stops the server it started. |
-| `SetupForm` / `LlamaRuntime` / `FileDownloader` | First-time setup checklist, finding and installing llama.cpp, and resumable downloads |
+| `LlamaServerManager` (`NovaChat.Core`) | `EnsureRunningAsync()` uses a running server if one exists, or starts `llama-server` and waits for it to load. `Dispose()` stops the server it started. |
+| `SetupForm` / `LlamaRuntime` / `FileDownloader` (the last two in `NovaChat.Core`) | First-time setup checklist, finding and installing llama.cpp, and resumable downloads |
 | `ChatSession` / `ChatStore` / `ChatsForm` | A conversation and its turns, saving each one to its own JSON file, and the window for managing them |
 | `AiInstructions` / `DocumentText` | Builds the system prompt from the instructions, the reply format, and up to 12,000 characters of source text. Extracts text from each file format. |
-| `SpeechListener` | Captures audio, detects speech, splits it into phrases, transcribes them with Whisper, and raises `TextRecognized` |
+| `SpeechListener` / `SpeechEngine` | `SpeechListener` captures audio with WASAPI and hands it, mixed down to mono, to `SpeechEngine` (in `NovaChat.Core`, shared with the Mac app). The engine resamples to 16 kHz, asks the WebRTC voice detector which frames are speech, splits them into phrases, transcribes them with Whisper, and raises `TextRecognized` |
 | `ScreenShareHiding` | Sets the display affinity of every top-level window in the process, including windows created later |
 | `ShortcutWatcher` | A low-level keyboard hook that detects the click-through shortcut in any app, including a lone modifier tap |
 | `ClickWatcher` | A low-level mouse hook that reports button presses outside the app's own windows. It is installed only while click-through is on and the window or the reply is in Dynamic mode. |
@@ -545,9 +573,15 @@ WASAPI loopback (PC audio) or WASAPI capture (microphone)
        └─ 30 ms frames → RMS silence gate → WebRTC VAD (very aggressive)
             └─ phrase = 300 ms pre-roll + speech, ending after ~0.45 s of silence
                (bursts under 300 ms are dropped; long speech is cut every 15 s)
-                 └─ Whisper.net (no context between phrases, no-speech threshold 0.6)
-                      └─ drop [Music], (laughs), ♪ … → TextRecognized → typed into the box and sent
+                 └─ microphone only: levelled to a usual loudness (at most 10×)
+                      └─ auto language: pick among the offered languages, keep the last one it was sure of (≥ 0.6)
+                           └─ Whisper.net (beam search, custom words as a hint, no context between phrases,
+                              no-speech threshold 0.6)
+                                └─ drop [Music], (laughs), ♪ …, segments under 0.4 confidence, and a phrase that
+                                   only echoes the custom words → TextRecognized → typed into the box and sent
 ```
+
+A microphone's sound also goes through a 100 Hz high-pass filter after resampling. In **Speech only**, turning the microphone off ends the open phrase, transcribes everything still queued, and then sends all of it as one message.
 
 Loopback capture delivers nothing while the PC is silent, so a timer ends the current phrase when the audio stops (for example, when a video is paused). When the app is listening to the Windows default device, it registers for device-change notifications and restarts on the new default.
 
@@ -592,7 +626,7 @@ The input box's native text and caret are hidden. `PromptTextPainter` redraws th
 | The status dot is red: *Can't hide from screen sharing* | Windows refused the request. Hiding needs Windows 10 version 2004 or later. On older builds, the window may appear as a black box in captures. |
 | *"Can't listen for speech: ..."* | Check the device in **Settings → Input**, then click **Save** to try again. A device that is unplugged or disabled can't be used. |
 | Listening is on but nothing is typed | Make sure the audio plays through the device you selected, and that it contains speech (music and other sounds are ignored). Choosing the spoken language instead of **Detect automatically** can improve accuracy. |
-| The speech model download fails | Save **Settings → Input** again to retry, or download `ggml-base.bin` yourself into `%LOCALAPPDATA%\NovaChat\models`. |
+| The speech model download fails | Save **Settings → Input** again to retry, or download the model file for your **Speech model** choice (such as `ggml-small-q5_1.bin`) yourself from `huggingface.co/ggerganov/whisper.cpp` into `%LOCALAPPDATA%\NovaChat\models`. |
 | A source is ignored | Check its status on **Settings → Instructions**. Legacy `.doc`/`.ppt`/`.xls` files and scanned PDFs have no readable text, and sources over 12,000 characters in total are cut off. |
 | *"This chat couldn't be saved"* | Check that `%LOCALAPPDATA%\NovaChat\chats` can be written to. The chat continues in memory until the app closes. |
 | winget setup fails | Setup falls back to GitHub automatically. To skip winget entirely, set `Server.Install.Method` to `GitHub`. |
@@ -613,7 +647,7 @@ The input box's native text and caret are hidden. `PromptTextPainter` redraws th
 - **Sources share the context window.** They are limited to 12,000 characters in total and are sent with every message. With an online API, they are sent to that service too.
 - **No OCR.** Scanned PDFs and legacy binary Office formats (`.doc`, `.ppt`, `.xls`) can't be read.
 - **Screen-share hiding covers software capture only.** It works with apps that capture through Windows. It can't hide the window from a phone camera, a capture card, or another display output.
-- **Typing is turned off while speech input is on.** Recognized speech is sent automatically.
+- **Typing is turned off while the microphone is on.** Recognized speech is sent automatically (in **Speech only**, when the microphone is turned off). Turn the microphone off to type in **Speech**.
 - **Sampling settings** (temperature, context length) can only be changed in `appsettings.json`.
 - **Text only.** The model can also handle images and audio (with the `mmproj` file), but the app doesn't use that.
 - **Windows-only** (WinForms and Win32 APIs), built for x64.
@@ -663,9 +697,9 @@ The input box's native text and caret are hidden. `PromptTextPainter` redraws th
    ```
 2. Build:
    ```bash
-   dotnet build WinFormsApp1.slnx
+   dotnet build NovaChat.All.slnx
    ```
-   On macOS or Linux, add `-p:EnableWindowsTargeting=true` to check that it compiles.
+   That builds the Windows app, the Mac app and `NovaChat.Core`. On macOS or Linux, add `-p:EnableWindowsTargeting=true` to check that it compiles.
 3. Commit and open a pull request.
 
 Please don't commit `.gguf` model files or build output (`bin/`, `obj/`).
