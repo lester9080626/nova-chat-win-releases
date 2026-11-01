@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.4.4
+
+| Area | What changed |
+|---|---|
+| **Update button** | **Settings → Update** downloads the new installer (`NovaChat-<version>-win-x64-setup.exe`) from the public releases page and opens it, like the Mac app opens its disk image. The installer closes Nova Chat, replaces its files and offers to start the new version. Before, the button unpacked the new files over the running app, which Windows blocks for the exe and loaded libraries, so the version never changed. |
+
 ### v1.4.3
 
 | Area | What changed |
@@ -213,7 +219,7 @@ Every release is published at <https://github.com/lester9080626/nova-chat-win-re
 | File | What it is |
 |---|---|
 | `NovaChat-<version>-win-x64-setup.exe` | **The installer (recommended).** Installs for your Windows account only, so no administrator rights are needed, and adds Start menu and optional desktop shortcuts. Uninstall it from **Settings → Apps**. |
-| `NovaChat-<version>-win-x64.zip` | **The installed files, without the installer.** Unzip it anywhere and run `WinFormsApp1.exe`. The in-app updater downloads this file. |
+| `NovaChat-<version>-win-x64.zip` | **The installed files, without the installer.** Unzip it anywhere and run `WinFormsApp1.exe`. |
 
 The executable isn't code-signed, so Windows SmartScreen or Defender may warn about it the first time. Choose **More info → Run anyway**, or allow it in **Settings → Privacy & security**.
 
@@ -666,7 +672,7 @@ The input box's native text and caret are hidden. `PromptTextPainter` redraws th
 - [x] Render Markdown in replies, switched from the tray menu
 - [x] AI model chaining — up to six models pre-process the reply before the base model
 - [x] Show / Hide window global shortcut (separate from click-through)
-- [x] In-app update checker — notifies at startup when a new GitHub release is available
+- [x] In-app updater — Settings shows when a new GitHub release is out, and **Update** downloads and opens its installer
 - [x] Response source shows the active model name
 - [x] Reply navigation — step through earlier replies with arrow buttons and configurable global shortcuts
 - [x] Activity tracking, daily digest, and AI intent detection
