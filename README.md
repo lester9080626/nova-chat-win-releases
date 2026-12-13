@@ -50,6 +50,13 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.4.5
+
+| Area | What changed |
+|---|---|
+| **Speech recognition** | Quiet, distant, or mumbled speech is picked up more reliably: soft first syllables aren't clipped, quiet input is gently levelled before speech detection, short pauses (~0.9 s) no longer split sentences too early, and multi-channel mics or surround system audio focus on active voice channels without diluting dialogue. |
+| **Automatic language** | Short phrases no longer flip the detected language; Whisper waits for a longer, confident phrase before locking in a new language. |
+
 ### v1.4.4
 
 | Area | What changed |
