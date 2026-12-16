@@ -50,6 +50,13 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.4.6
+
+| Area | What changed |
+|---|---|
+| **Live Screen Vision** | Click the new **Eye** button (next to the input box, or beside the microphone in Speech and Speech only modes), press **Ctrl+Alt+V**, or use **See screen** in the tray menu so Nova Chat can see your screen live while you type or listen to speech. Supports **Live (On-Ask)** and proactive **Live Watch** modes, full screen or active window capture, before/after frames when the screen changes mid-sentence, optional 1:1 cursor zoom, and automatic local Gemma 4 `mmproj` download. Images stay in memory only and Nova Chat's own overlay is excluded. |
+| **Smart speech turn-taking** | Mid-sentence pauses merge automatically, standalone filler is skipped, and continuing a thought while a reply is streaming cancels and merges cleanly. Configure **Immediate**, **Balanced**, or **Patient** in **Settings → Input**. |
+
 ### v1.4.5
 
 | Area | What changed |
