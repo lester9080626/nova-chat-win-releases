@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.5.0
+
+| Area | What changed |
+|---|---|
+| **Slide hide & show** | Pressing your Hide/Show shortcut (**Ctrl** by default) or toggling **Show Chat Window** smoothly slides the chat window off the screen edge matching its position (**Top** → top, **Bottom** → bottom, **Middle Left** → left, **Middle Right** → right, **Center** → top default), leaving a compact inward-pointing arrow tab docked on that edge to pull it back. Respects **Always on top** and **Hide from screen sharing**, clips cleanly to the active monitor's working area, and keeps replies and speech recognition running while hidden. |
+
 ### v1.4.6
 
 | Area | What changed |
