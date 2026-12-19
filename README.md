@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.5.1
+
+| Area | What changed |
+|---|---|
+| **Focus Buddy** | Optional timed focus blocks (5–90 min, default 25) started from the tray menu or **Ctrl+Alt+F**, with customizable **Distraction apps**, **Gentle / Snarky / Drill Sergeant** nudges (non-focus-stealing, click-through, hidden from screen sharing), great-escape lines, streak tracking, and an end-of-session AI recap in a new chat. Off by default in **Settings → Focus**. |
+
 ### v1.5.0
 
 | Area | What changed |
