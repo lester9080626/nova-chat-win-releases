@@ -50,6 +50,17 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.6.0
+
+| Area | What changed |
+|---|---|
+| **Morning Brief** | Optional daily check-in (off by default in **Settings → Focus**, default `08:00`) that opens `Morning Brief - YYYY-MM-DD` on your first launch after the brief time with yesterday's activity and focus summary, asks *"What's the one thing you want to get done today?"*, shows `Today: <goal>` in the tray menu, and launches a 25-minute focus block on it when Focus Buddy is on. |
+| **Meeting Notes** | **Record meeting** in the tray menu transcribes PC audio in memory on your PC (up to 3 hours) and posts structured notes (**Summary**, **Decisions**, **Action items**, **Open questions**, **Follow-up email draft**) in a new chat, with an optional **Save full transcript** toggle in **Settings → Input**. |
+| **Quick Ask** | Press **Ctrl+Alt+Q** in any app to send highlighted text with a preset (**Explain**, **Make polite**, **Summarize**, **Translate to English**, **Reply to this**) while preserving your clipboard. Configure shortcut and default preset in **Settings → Shortcut**. |
+| **Nova Wrapped** | Weekly summary card (**Nova Wrapped** in the tray menu or `/wrapped`) showing focus time, top 3 apps, longest streak, personality label, copyable text export, and an optional one-line AI flourish. |
+| **Mood tray icon** | The tray icon and tooltip show Nova Chat's live state (**Drifting**, **Milestone**, **Focus**, **Listening**, **Thinking**, **Offline**, **Calm**), with an **Animated tray icon** toggle in **Settings → Appearance**. |
+| **Interview Mode** | New **Settings → Other** page with a one-click **Interview Mode** preset that configures Speech on PC audio (**Small**, **Balanced**, mic on), turns off Vision, Activity tracking, Smart Intent, Focus Buddy, and Morning Brief, sets **Fixed** positioning, and keeps **Hide from screen sharing** on while leaving **Instructions** and **Sources** untouched. |
+
 ### v1.5.1
 
 | Area | What changed |
@@ -357,6 +368,7 @@ Open **Settings...** from the tray menu. The window opens just below the chat wi
 | **Input** | **Typing**, **Speech**, or **Speech only**. For the speech modes, choose **Listen to** (sound playing on this PC, or a microphone), the device (the Windows default, or a specific device), the **language** (detect automatically, English, Filipino, Spanish, Portuguese, French, German, Japanese, Korean, Chinese, Hindi, or Indonesian), the **Speech model** (Small, Medium, or Large), and **Custom words** (names and terms that get misheard, separated by commas). | **Save**. Saving again also retries speech input if it failed to start. |
 | **Shortcut** | The click-through shortcut, the show / hide shortcut, the two reply-navigation shortcuts (**Previous reply** and **Next reply**), and the **Microphone shortcut** (default **Ctrl+Alt+M**). Two shortcuts can't share a key; **Save** asks you to change one. Each can be **Alt**, **Ctrl**, or **Shift** tapped on its own, a key combined with Ctrl, Alt, or Shift (such as `Shift+Up`), or a function key (such as `F8`). **Backspace** removes a shortcut. Defaults: **Alt** for click-through, **Shift+Up** / **Shift+Down** for navigation. | **Save** |
 | **Instructions** | Write your own **instructions** for the base model, or choose **Use the default instructions**. Models added under **More models** use their own instructions instead. Add or remove **source** files, which every model gets (the added models and the base model), and see each file's status and the total character count. | **Save** |
+| **Other** | One-click **Interview Mode** preset that configures Speech on PC audio, turns off Vision, Activity tracking, Focus Buddy, and Morning Brief, sets **Fixed** positioning, and enables **Hide from screen sharing** while keeping your **Instructions** and **Sources** intact. | **Save** |
 
 Deleting the model asks for confirmation first. If the app started `llama-server`, it stops the server, then deletes the model file and any partial download.
 
