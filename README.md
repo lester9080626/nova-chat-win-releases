@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.7.2
+
+| Area | What changed |
+|---|---|
+| **UI/UX & accessibility redesign** | Unified dark palette with High Contrast support, left-hand keyboard-navigable Settings list, single-tab-stop composer toolbar with shape state cues and Narrator listening announcements, safer Delete confirmations (**Keep** focused by default), persistent dismissible toasts, and improved OS text-scaling support. |
+
 ### v1.7.1
 
 | Area | What changed |
