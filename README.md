@@ -50,6 +50,18 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.7.0
+
+| Area | What changed |
+|---|---|
+| **Companion Achievements** | Twelve local milestone badges with a one-time first-launch summary card, sequential non-focus-stealing unlock toasts (hidden from screen sharing), a twelve-badge list on **Nova Wrapped**, and a **Show achievements** toggle in **Settings → Other** (all data stays on your PC). |
+| **Quiz Me** | Generate flashcards from reference sources or a chat reply (`/quiz`), save selected cards locally, and review due cards daily with SM-2 spaced repetition, a **Quiz: N due** tray item, and an optional launch reminder. |
+| **Source Librarian** | Splits long reference sources into passages and ranks the most relevant ones per message within a configurable **Source budget** (`12,000`–`48,000` characters) in **Settings → Instructions**. |
+| **Read Replies Aloud** | Speaks finished replies with Windows' built-in voice (voice/speed in **Settings → Voice**, global stop shortcut **Ctrl+Alt+S**, and self-speech suppression while listening to PC audio). |
+| **Live Captions** | Floating click-through caption bar (hidden from screen sharing) displaying up to three lines of live recognized speech, with optional translation in **Settings → Input**. |
+| **Speech processing (GPU / CPU)** | Improved speech speed and multilingual accuracy, plus a **GPU** / **CPU** speech processing toggle in **Settings → Other**. |
+| **Conversation Mode** | Updated for live job interviews to turn off **Read replies aloud**, **Live captions**, **Show achievements**, and **Animated tray icon** in addition to Vision, Activity tracking, Smart Intent, Focus Buddy, and Morning Brief (all individually toggleable in Settings). |
+
 ### v1.6.1
 
 | Area | What changed |
