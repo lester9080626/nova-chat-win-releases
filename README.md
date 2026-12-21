@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.7.3
+
+| Area | What changed |
+|---|---|
+| **Speech reliability & noise-gate fixes** | Raised the noise-gate floor and tightened Windows VAD gain to prevent amplifying room silence, preserved short trailing words after 12-second phrase splits, stopped capture before detaching handlers so final audio isn't dropped, kept Speech Only dictation across device-switch recovery, and flushed pending Speech-mode turns when turning off the microphone. |
+
 ### v1.7.2
 
 | Area | What changed |
