@@ -50,6 +50,14 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.8.2
+
+| Area | What changed |
+|---|---|
+| **Chat controls, search & timestamps** | Added **Stop** (`Esc`) cancellation, **Copy reply** / **Copy code** / **Retry** actions, clickable Markdown links, real per-turn timestamps, chat search + Markdown export, and lazy single-turn rendering on macOS with atomic background saves. |
+| **Smart Screen Vision & shortcuts** | Added a toggle in **Settings → Vision** (*"Only attach screen when prompt asks about it"*, on by default) plus softer vision prompt guidance so unrelated prompts don't force screen descriptions; consolidated global shortcuts into one hook/tap per platform, preventing `Ctrl+Click`/`Alt+Click` misfires on Windows and `Shift+Up/Down` swallowing on macOS. |
+| **Streaming & Core fixes** | Added inter-chunk idle timeouts, `<think>` tag stripping, `ActivityDigest` title-duration ranking and DST fixes, Night Owl / 5-day calendar streak fixes, `ReadAloudText` HTML/LaTeX cleanup, and load-time settings clamping. |
+
 ### v1.8.1
 
 | Area | What changed |
