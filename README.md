@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.8.0
+
+| Area | What changed |
+|---|---|
+| **App Modes system & Mode Picker** | Added six focused workspaces (**Everyday Chat**, **Conversation**, **Meetings & Voice**, **Study & Screen**, **Focus & Habits**, and **All Features**) with a startup/live Mode Picker, non-destructive live hot-switching, per-mode custom instructions (with legacy migration), Screen Vision enabled in **Conversation** mode, model chaining available in every mode, and a locked-off-when-excluded base-model file-reading toggle in Settings → Instructions. Existing users upgrade to **All Features** without losing settings. |
+
 ### v1.7.4
 
 | Area | What changed |
