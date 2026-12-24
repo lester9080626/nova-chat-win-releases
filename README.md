@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.8.4
+
+| Area | What changed |
+|---|---|
+| **Run at startup & Settings → System** | Added automatic launch at Windows/macOS sign-in (defaulted to **On** after first-time install) with a dedicated **Settings → System** toggle available across all App Modes, plus status feedback for Windows Startup Apps and macOS Login Items approval. |
+
 ### v1.8.3
 
 | Area | What changed |

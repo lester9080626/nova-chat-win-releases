@@ -3,7 +3,7 @@
 ; The build workflow passes the project's version with /DAppVersion=X.Y.Z; the default below is
 ; only used when the script is compiled by hand.
 #ifndef AppVersion
-  #define AppVersion "1.8.3"
+  #define AppVersion "1.8.4"
 #endif
 
 [Setup]
@@ -39,5 +39,25 @@ Name: "{group}\Nova Chat"; Filename: "{app}\WinFormsApp1.exe"
 Name: "{group}\{cm:UninstallProgram,Nova Chat}"; Filename: "{uninstallexe}"
 Name: "{commondesktop}\Nova Chat"; Filename: "{app}\WinFormsApp1.exe"; Tasks: desktopicon
 
+[Registry]
+; Default Launch at Startup to on for first-time installs (when no usersettings.json exists yet).
+; Existing users keep whatever they chose in Settings > System.
+Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "NovaChat"; ValueData: """{app}\WinFormsApp1.exe"""; Flags: uninsdeletevalue; Check: IsFirstInstall
+
 [Run]
 Filename: "{app}\WinFormsApp1.exe"; Description: "{cm:LaunchProgram,Nova Chat}"; Flags: nowait postinstall skipifsilent
+
+[Code]
+function IsFirstInstall: Boolean;
+begin
+  Result := not FileExists(ExpandConstant('{localappdata}\NovaChat\usersettings.json'));
+end;
+
+procedure CurUninstallStepChanged(CurUninstallStep: TUninstallStep);
+begin
+  if CurUninstallStep = usUninstall then
+  begin
+    RegDeleteValue(HKCU, 'Software\Microsoft\Windows\CurrentVersion\Run', 'NovaChat');
+    RegDeleteValue(HKCU, 'Software\Microsoft\Windows\CurrentVersion\Explorer\StartupApproved\Run', 'NovaChat');
+  end;
+end;
