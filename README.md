@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.7.4
+
+| Area | What changed |
+|---|---|
+| **Chat grounding, context-aware sources & per-model file access** | Unified chat request assembly with strict turn alternation, automatic context-window trimming, and cleaner chain-model handoffs; improved source passage retrieval using recent conversation context while skipping unrelated passages; removed duplicate dispatched speech context; and added per-model toggles in Settings to control whether the base model and each chain model read uploaded files. |
+
 ### v1.7.3
 
 | Area | What changed |
