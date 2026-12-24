@@ -50,6 +50,14 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.8.3
+
+| Area | What changed |
+|---|---|
+| **App modes & Settings sync** | Fixed live mode switching speech listener and Live Captions sync, synced `Study & Screen` Vision overrides with Settings, ended active Focus sessions cleanly when switching to modes without Focus Buddy, prevented Conversation mode from mutating saved `HideFromScreenSharing` or wiping saved microphone devices, and fixed Morning Brief mode-policy checks. |
+| **Mid-stream navigation & cancel cleanup** | Made reply navigation and **Show/Hide prompt** safe during active streaming without corrupting earlier turns or touching disposed controls, and cleaned up dangling user turns and stuck chain/status text on pre-stream failures or `Esc`/Stop cancellation. |
+| **Core rules, TTS & shortcuts** | Fixed Five-Day Streak same-day session evaluation, preserved system instructions on oversized user pastes, fixed multi-line `$$...$$` display math and currency `$` preservation in Read Aloud, and improved shortcut token validation and modifier-synonym conflict detection. |
+
 ### v1.8.2
 
 | Area | What changed |

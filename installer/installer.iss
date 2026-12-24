@@ -3,7 +3,7 @@
 ; The build workflow passes the project's version with /DAppVersion=X.Y.Z; the default below is
 ; only used when the script is compiled by hand.
 #ifndef AppVersion
-  #define AppVersion "1.8.2"
+  #define AppVersion "1.8.3"
 #endif
 
 [Setup]
