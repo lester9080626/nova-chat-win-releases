@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.8.1
+
+| Area | What changed |
+|---|---|
+| **Speech & status indicators** | Kept **Speech** and **Speech only** available together across all speech-enabled modes (including **Conversation**), removed the listening/hearing and seeing-screen text labels from the chat window, and updated the microphone icon's dot to be **filled** when listening and **border-only** when actively hearing speech. |
+
 ### v1.8.0
 
 | Area | What changed |
