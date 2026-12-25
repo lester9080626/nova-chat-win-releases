@@ -50,6 +50,14 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.9.0
+
+| Area | What changed |
+|---|---|
+| **Boss Arena & Brain Arcade** | Added multi-step **Boss Battles**, **XP & Levels**, **Daily Quests**, **Streak Freezes**, **Commitment Contracts**, **Quiz Blitz**, and **Procrastination Roulette** 5-minute sprints. |
+| **Flow Radar & Sparring Ring** | Added **Where Was I?** recaps, **60-Second Brain Dump Sorter**, **Ask My Day**, **Energy Map**, **The Sparring Ring**, **Devil's Advocate**, and live **Speech Coach** HUD. |
+| **Companion Lounge** | Added **Time Capsule Letters** (with "Then vs. Now" delivery cards), **Cosmetic Wardrobe** (live Accent Themes, Tray Pet Skins, Nova Personas, Nudge Voice Packs), **Audio Journal**, **Milestone Seals**, opt-in **Nova Cameos**, and unified cross-mode portals. |
+
 ### v1.8.4
 
 | Area | What changed |
