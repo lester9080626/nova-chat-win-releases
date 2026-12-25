@@ -50,6 +50,15 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.9.1
+
+| Area | What changed |
+|---|---|
+| **Interactive Product Tour (All 11 Modes)** | Added guided first-visit spotlight tours with a click-through dimmed scrim and floating coachmark card across every mode (Everyday Chat, Conversation, Meetings & Voice, Study & Screen, Focus & Habits, Boss Arena, The Sparring Ring, Brain Arcade, Flow Radar, Companion Lounge, and All Features). |
+| **Mode Picker & Settings Tour Hub** | Added `Guided tour` / `✓ Toured` badges and a **Take tour after launching** toggle to the Mode Picker, plus a live completion summary (`X of 11 mode tours completed`), **Tutorial** replay button, and **Reset all mode tours** in Settings. |
+| **Smart Shortcut Pills & Safety** | Clicking any shortcut pill opens **Settings → Shortcut** and auto-resumes the tour where you left off. Tours respect live rounds/recordings, unsaved Time Capsule drafts, privacy consent, and screen-share hiding. |
+| **Chat Bubble Polish** | Improved Copy and Retry button behavior on chat bubbles. |
+
 ### v1.9.0
 
 | Area | What changed |
