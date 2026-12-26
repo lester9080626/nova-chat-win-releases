@@ -50,6 +50,13 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.9.4
+
+| Area | What changed |
+|---|---|
+| **Settings → About (Windows & macOS)** | Added a dedicated **About** page in Settings (available across all App Modes) featuring a cosmic hero card, feature highlights, version/platform/runtime details, open-source acknowledgements, **Copy system info**, and **Open data folder** actions. |
+| **VLT Ownership & Metadata** | Added **Owned by VLT** branding and copyright notice in Settings → About as well as Windows and macOS application metadata. |
+
 ### v1.9.3
 
 | Area | What changed |

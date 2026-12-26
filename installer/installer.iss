@@ -3,13 +3,13 @@
 ; The build workflow passes the project's version with /DAppVersion=X.Y.Z; the default below is
 ; only used when the script is compiled by hand.
 #ifndef AppVersion
-  #define AppVersion "1.9.3"
+  #define AppVersion "1.9.4"
 #endif
 
 [Setup]
 AppName=Nova Chat
 AppVersion={#AppVersion}
-AppPublisher=Nova Chat
+AppPublisher=VLT
 AppPublisherURL=https://github.com/lester9080626/nova-chat-win-releases
 AppSupportURL=https://github.com/lester9080626/nova-chat-win-releases/issues
 AppUpdatesURL=https://github.com/lester9080626/nova-chat-win-releases/releases
