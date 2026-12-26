@@ -50,6 +50,14 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.9.2
+
+| Area | What changed |
+|---|---|
+| **Constellation Card Splash Screen** | Added a frameless, centered floating dark cosmic splash screen (`360 × 400` logical px, DPI-aware) on both Windows and macOS. |
+| **3-Phase Star Assembly & Loader** | Swirling star particles with glow halos and curved trails assemble the Nova AI icon, peak with a 4-point star flare, cross-fade into the crisp icon, and transition into a cyan-to-violet-to-pink circular progress ring (`0% → 100%`) driven by real startup steps. |
+| **Skip, Accessibility & Privacy** | Click or press `Esc` to skip immediately; respects Reduced Motion and High Contrast settings and honors **Hide in Screen Share** from the very first frame. |
+
 ### v1.9.1
 
 | Area | What changed |
