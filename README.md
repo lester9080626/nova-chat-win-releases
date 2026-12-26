@@ -8,6 +8,12 @@
 
 **Nova Chat is a desktop AI companion that runs on your own PC.** It lives in the system tray and sits as a translucent panel at the top of your screen. It can listen and reply hands-free, and you can keep it out of screen shares and recordings.
 
+> ### 📖 Complete User Documentation (v1.9.4)
+> Looking for a clear, non-technical, step-by-step guide to **every feature and all 11 App Modes**?  
+> **[Read the Full Windows User Guide →](docs/README.md)**
+>
+> **Quick Jumps:** [Getting Started](docs/getting-started.md) · [Everyday Basics](docs/everyday-basics.md) · [All 11 App Modes](docs/modes/README.md) · [Shortcuts & Commands](docs/shortcuts-and-commands.md) · [Settings Reference](docs/settings-reference.md) · [Privacy & Data](docs/privacy-and-data.md) · [Troubleshooting & FAQ](docs/troubleshooting-and-faq.md)
+
 This repository holds both apps: the Windows app (**C# / Windows Forms on .NET 10**, described here) and the Mac app in [`NovaChat.Mac/`](NovaChat.Mac/README.md) (Avalonia), which share their settings, chats, model client and documents in `NovaChat.Core/`. The two are released and versioned separately, with `win-v` and `mac-v` tags.
 
 The Windows app is built with **C# / Windows Forms on .NET 10**. By default it runs [Gemma 4 E4B Uncensored (HauhauCS, Aggressive)](https://huggingface.co/HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive) through [llama.cpp](https://github.com/ggml-org/llama.cpp), and it transcribes speech with [Whisper](https://github.com/ggml-org/whisper.cpp), also on your PC. You don't need a cloud account, an API key, or a separate model install, and the app has no telemetry. To use a hosted model, you can switch to any OpenAI-compatible API in the Settings window.
