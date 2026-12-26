@@ -50,6 +50,12 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.9.3
+
+| Area | What changed |
+|---|---|
+| **Public Release Repositories & Version Parity** | Updated release workflows, repository links, and the macOS in-app updater (`UpdateChecker`) to use `lester9080626/nova-chat-mac-releases` and `Lester-Org/ai-companion-application`, keeping Windows and macOS aligned on the same release version. |
+
 ### v1.9.2
 
 | Area | What changed |
@@ -352,8 +358,8 @@ The executable isn't code-signed, so Windows SmartScreen or Defender may warn ab
 ### 1. Clone and run
 
 ```bash
-git clone https://github.com/Lester-Org/ai-companion-win-app.git
-cd ai-companion-win-app
+git clone https://github.com/Lester-Org/ai-companion-application.git
+cd ai-companion-application
 dotnet run --project WinFormsApp1/WinFormsApp1.csproj
 ```
 
@@ -587,7 +593,7 @@ When `AutoStart` is `false`, the setup window is never shown, because the extern
 ### Project structure
 
 ```
-ai-companion-win-app/
+ai-companion-application/
 ├── README.md
 ├── .gitignore                     # ignores bin/, obj/, .vs/, *.user, *.gguf
 ├── NovaChat.slnx                  # Visual Studio on Windows: the Windows app and NovaChat.Core. F5 runs the Windows app
