@@ -30,7 +30,7 @@ Because **All Features** lets you mix and match freely, you can build your own d
    - Uncheck any Play tools you don't use (for example, uncheck Sparring Partner or Quiz Blitz if you only want **Boss Battles**, **Brain Dump Sorter**, and **Energy Map**) — this immediately declutters your system tray menu!
    - Enable opt-in tools here whenever you want them: **Commitment Contracts** and **Nova Cameos** (`1–5/day`).
 4. **Configure your favorite Core tools:**
-   - **Settings → Vision:** Turn Live Screen Vision on (`On-Ask` or `Live Watch`), choose Capture area & Capture method, enable local OS OCR or **Privacy Guard**, or leave Vision `Off` until you tap **`Ctrl+Alt+V`**.
+   - **Settings → Vision:** Turn Live Screen Vision on (`On-Ask` or `Live Watch`), configure one-press **Snap & Explain (`Ctrl+Alt+E`)** capture behavior and default prompt, choose Capture area & Capture method, enable local OS OCR or **Privacy Guard**, or leave Vision `Off` until you tap **`Ctrl+Alt+V`**.
    - **Settings → Voice:** Pick a Windows **System voice** or install optional offline **Kokoro AI (Local Neural)** voices (53 voices across 9 languages), preview with **▶ Test voice**, and set speed for Read Replies Aloud.
    - **Settings → Files:** Upload your documents and adjust your **Source budget** (`12,000–48,000 chars`) and per-model file access.
    - **Settings → Activity & Focus:** Opt into local Activity Tracking, configure Focus Buddy nudges, and set your Morning Brief time.

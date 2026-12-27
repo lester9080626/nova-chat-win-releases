@@ -17,9 +17,22 @@ Use any of three quick methods:
 3. Right-click the system tray icon → **See screen ▸** to pick your mode, capture area, or quick capture actions:
    - **Mode:** **Off**, **Live (see on ask & speech)** *(On-Ask)*, or **Live Watch (proactive commentary)** (watches quietly for meaningful screen changes and offers helpful commentary automatically, respecting your cooldown and rate limits).
    - **Capture area:** **Capture full screen**, **Capture active window only**, or **Capture selected region**.
-   - **Quick actions:** **Snip screen region...** and **Pin current screen** *(flips to **Unpin screen** when active)*.
+   - **Quick actions:** **Snap & Explain** (`Ctrl+Alt+E`), **Snip screen region...**, and **Pin current screen** *(flips to **Unpin screen** when active)*.
 
 > **First-time local download:** If you use Nova's local Gemma 4 model, turning on Screen Vision for the first time automatically downloads the matching local vision projector (`mmproj`, **~945 MB**) to `%LOCALAPPDATA%\NovaChat\models`. You only download this once.
+
+### Snap & Explain (One-Press Screen Explanation)
+
+Need an instant explanation of an error message, chart, slide, or webpage without switching windows or typing a prompt?
+
+1. Press **`Ctrl + Alt + E`** from any app—or right-click the system tray icon and choose **See screen ▸ Snap & Explain**.
+2. Nova captures your screen and immediately asks the AI to explain what you're looking at:
+   - **Works even when See Screen is Off:** Snap & Explain never overwrites your saved See Screen mode (`Off`, `On-Ask`, or `Live Watch`).
+   - **Preserves your draft:** Any unfinished text already sitting in Nova's input box stays untouched.
+   - **Respects Click-Through focus:** When **Click-Through** is turned on, Snap & Explain slides Nova into view—and returns from region snipping—without stealing keyboard focus from the app you're using.
+   - **Instant capture vs. Drag to snip:** Open **Settings → Vision → Snap & Explain** to choose **Instant capture (Recommended)** (uses your configured **Capture area** and **Capture method** in one press) or **Drag to snip region first** (opens the region-snip overlay and sends as soon as you release the mouse).
+   - **Mode-aware & custom Default prompt:** Leave **Default prompt** blank in **Settings → Vision** to automatically tailor the explanation to your active App Mode (for example, step-by-step problem solving in **Study & Screen**, concise talking points in **Conversation**, pushback & talking points in **The Sparring Ring**, a quick recall check in **Brain Arcade**, or the clearest next step in **Flow Radar**)—or write your own prompt (up to 300 characters).
+   - **Shortcut & privacy checks:** Customize or clear the shortcut in **Settings → Shortcut** (with automatic conflict checks). Snap & Explain honors **Privacy Guard**, **Hide from Screen Sharing**, and the one-time Online API cloud reminder. *(If you use a local model and haven't loaded vision yet in this session, turn on **See screen** once so the local `mmproj` vision projector downloads and loads.)*
 
 ### Region Snipping, Pinned Screens, Image Paste & `/see`
 
@@ -35,6 +48,8 @@ Use any of three quick methods:
 |---|---|---|
 | **Capture area** | `Full screen` | Choose **Full screen** (the monitor showing your active app), **Active window only** (sharper text and keeps other windows private), or **Selected region** (captures only the rectangular area you snip). |
 | **Capture method** | `Standard capture (Recommended)` | Choose **Standard capture (Recommended)** for compatible desktop capture across all screens and apps, or **Fast direct capture** to capture active windows directly from Windows' compositor (cleaner for covered windows, with automatic desktop fallback). |
+| **Snap & Explain behavior** | `Instant capture (Recommended)` | Choose **Instant capture (Recommended)** to capture your configured capture area and explain it in one press, or **Drag to snip region first** to draw a box around the exact area you want before sending automatically on release. |
+| **Snap & Explain default prompt** | *(Blank — adapts per mode)* | Optional custom prompt (up to 300 characters) sent whenever you trigger **Snap & Explain**. Leave blank to automatically adapt to your active App Mode. |
 | **Only attach screen when prompt asks about it** | **ON** | Smart filter! Keeps unrelated chats fast by skipping screenshots when your question clearly isn't about your screen (e.g., *"Give me a pasta recipe"*), while attaching your screen whenever you reference it (including multilingual visual cues) or start with **`/see`**. |
 | **Attach before & after frames** | **ON** | If your screen changes mid-sentence while you're typing or speaking, Nova attaches both the "before" and "after" views so it sees what changed! |
 | **Include 1:1 zoomed crop around mouse cursor** | **OFF** | Adds a crisp magnified crop right around where your mouse is pointing—amazing for tiny spreadsheet cells, small UI buttons, or dense code. |

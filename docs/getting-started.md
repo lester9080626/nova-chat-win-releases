@@ -27,7 +27,7 @@ Every release on the [Nova Chat for Windows Releases page](https://github.com/le
 
 ### Step-by-Step Installation (Installer)
 
-1. Download **`NovaChat-1.9.6-win-x64-setup.exe`** (or the latest version) from the Releases page.
+1. Download **`NovaChat-1.9.7-win-x64-setup.exe`** (or the latest version) from the Releases page.
 2. Double-click the downloaded `.exe` file.
 3. **If Windows SmartScreen appears ("Windows protected your PC"):**
    Nova Chat is an independent release and is not yet code-signed with a commercial Windows certificate, so Windows shows a standard warning on first run.

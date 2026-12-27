@@ -83,6 +83,9 @@ Nova has a built-in echo guard when both **Read replies aloud** (System or Kokor
 
 ## Screen Vision, Files & Modes
 
+### Snap & Explain says to turn on See screen first (local model)
+When you run Nova's local AI model and **See screen** has not been turned on yet in the current session, the local `llama-server` starts without the vision projector (`mmproj`) loaded. Click the **👁 Eye** button (or press **`Ctrl+Alt+V`**) once to download/enable local vision support—after that, **Snap & Explain (`Ctrl+Alt+E`)** works even if you switch See screen back off. *(If you use a vision-capable Online API, Snap & Explain works immediately without turning on See screen.)*
+
 ### Screen Vision says *"Paused for privacy"*
 Nova's **Privacy Guard** is ON by default and automatically pauses screen capture whenever a password manager (like 1Password, Bitwarden, KeePassXC, etc.) or a private browsing / sensitive window (`InPrivate`, `Incognito`, `.env`, `Password`, `2FA`) is in the foreground. Switch away from the sensitive window to resume, or edit the excluded lists in **Settings → Vision → Privacy guard**.
 
