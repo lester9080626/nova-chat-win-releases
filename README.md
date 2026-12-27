@@ -50,6 +50,13 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.9.7
+
+| Area | What changed |
+|---|---|
+| **Snap & Explain (Global Shortcut & Menu)** | Added **Snap & Explain** (`Ctrl+Alt+E` on Windows, `Control+Option+E` on macOS, plus **See Screen → Snap & Explain** in the tray/menu bar) to capture the screen and get an instant explanation from any app—even when **See Screen** is off—without clearing your unfinished draft. |
+| **Capture Behavior, Prompts & Click-Through Focus** | Added **Instant capture (Recommended)** vs. **Drag to snip region first** and customizable **Default prompt** (with automatic mode-aware prompts when left blank) in **Settings → Vision**, shortcut customization in **Settings → Shortcut**, non-focus-stealing reveal while **Click-Through** is on, and full **Privacy Guard** / **Hide from Screen Sharing** protection. |
+
 ### v1.9.6
 
 | Area | What changed |
