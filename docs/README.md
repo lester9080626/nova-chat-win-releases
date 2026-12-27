@@ -1,6 +1,6 @@
 # Nova Chat for Windows — Complete User Guide
 
-> **Version:** v1.9.4 &nbsp;|&nbsp; **Platform:** Windows 10 & Windows 11 (64-bit) &nbsp;|&nbsp; **Owned by VLT**
+> **Version:** v1.9.6 &nbsp;|&nbsp; **Platform:** Windows 10 & Windows 11 (64-bit) &nbsp;|&nbsp; **Owned by VLT**
 
 Welcome to the official **Nova Chat** user documentation for Windows! Whether you just installed Nova Chat for the first time or want to master every one of its **11 App Modes**, this guide walks you through everything in plain, everyday language—no technical background required.
 
@@ -77,8 +77,8 @@ Start with the **[App Modes Overview & Comparison Matrix](modes/README.md)**, or
 | Guide | What You'll Learn |
 |---|---|
 | **[AI Models & Model Chaining](features/ai-models-and-chaining.md)** | Using the local AI, connecting OpenAI / Claude / Gemini / OpenRouter / Groq, using Ollama or LM Studio, and chaining up to 7 models together |
-| **[Speech, Captions & Read Aloud](features/speech-and-audio.md)** | Typing vs. Speech vs. Speech Only, listening to PC audio vs. microphone, Whisper model sizes, Custom Words, Smart Turn-Taking, Live Captions, and Read Replies Aloud |
-| **[Live Screen Vision & Reference Files](features/screen-vision-and-files.md)** | On-Ask vs. Live Watch, cursor zoom, before/after frames, adding PDFs/Office docs/notes, Source Budget, and per-model file permissions |
+| **[Speech, Captions & Read Aloud](features/speech-and-audio.md)** | Typing vs. Speech vs. Speech Only, listening to PC audio vs. microphone, Whisper model sizes, Custom Words, Smart Turn-Taking, Live Captions, and Read Replies Aloud (Windows voices & optional offline Kokoro AI neural voices) |
+| **[Live Screen Vision & Reference Files](features/screen-vision-and-files.md)** | On-Ask vs. Live Watch, region snipping, pinned frames, image attachments, Capture method, local OS OCR, Privacy Guard, custom `mmproj`, adding PDFs/Office docs/notes, Source Budget, and per-model file permissions |
 
 ### Reference & Support
 | Guide | What You'll Learn |

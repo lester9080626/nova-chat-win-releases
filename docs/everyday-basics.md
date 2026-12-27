@@ -34,7 +34,7 @@ Nova Chat is designed as a sleek, distraction-free overlay that floats at the to
   - Click **Copy** (bottom-right of any bubble) to copy the message text; it flips to a checkmark briefly to confirm.
   - Click **Retry** (Responder bubbles only) to regenerate Nova's last answer.
   - **Right-click any bubble** for `Copy reply`, `Copy code block` (great for Markdown code snippets), and `Regenerate reply`.
-- **Eye Button (`👁` — See Screen):** Shown in modes with Screen Vision. One click toggles Live Screen Vision on or off.
+- **Eye Button (`👁` — See Screen) & Image Chips:** Shown in modes with Screen Vision. One click toggles Live Screen Vision on or off. In Vision-enabled modes, you can also paste screenshots (**`Ctrl+V`**) or drag and drop up to **3 images** (`.png`, `.jpg`, `.jpeg`, `.webp`, `.bmp`) directly onto the message box—removable chips (like `🖼 1 image attached ×` or `📌 Screen pinned ×`) appear right above the input box.
 - **Microphone Button (`🎤`):** Shown in speech-enabled modes when Input is set to **Speech** or **Speech only**. Click (or press **`Ctrl+Alt+M`**) to toggle live listening on or off.
 - **Send / Stop Button (`➤` / `■`):** Click **`➤`** (or press **`Enter`**) to send. While Nova is generating a reply, this button turns into a square **Stop** button—click it or press **`Esc`** to stop mid-reply cleanly.
 - **Screen-Share Status Pill (bottom-right):**
@@ -58,7 +58,7 @@ The menu automatically adapts to your **Active Mode** so you only see the tools 
 | **Mode & Tour** | `Mode: <Active Mode>`<br>`Switch Mode...`<br>`Take Mode Tour...` / `Replay Mode Tour...`<br>`Show Chat Window` | Shows your current mode, opens the Mode Picker, starts/replays the spotlight tutorial for your current mode, or slides the window in/out. |
 | **CHATS** | `New chat`<br>`Chats ▸` | Starts a fresh conversation with clean memory, or switches among your **25 most recent chats** (plus **Manage chats...** for all of them). |
 | **WINDOW** | `Always on top`<br>`Click-through`<br>`Hide from screen sharing` | Controls whether Nova floats over other apps, lets clicks pass through, and stays invisible in screen shares/recordings. |
-| **REPLIES AND VOICE** | `Markdown formatting`<br>`Read replies aloud` / `Stop speaking`<br>`Listen to PC audio` / `Listen to microphone`<br>`Record meeting`<br>`See screen ▸` | Switches replies between formatted Markdown and plain text, controls spoken replies, toggles Whisper speech listening, records meetings, and controls Live Screen Vision (items appear when supported by your active mode). |
+| **REPLIES AND VOICE** | `Markdown formatting`<br>`Read replies aloud` / `Stop speaking`<br>`Listen to PC audio` / `Listen to microphone`<br>`Record meeting`<br>`See screen ▸` | Switches replies between formatted Markdown and plain text, controls spoken replies (Windows or Kokoro AI voices), toggles Whisper speech listening, records meetings, and controls Live Screen Vision (mode, capture area, **Snip screen region...**, and **Pin current screen**). Items appear when supported by your active mode. |
 | **ACTIVITY** *(mode-dependent)* | `Track My Activity`, `Summarize My Day`, `Analyze Last 7 Days`, `Nova Wrapped`, `Quiz: N due`, Focus session, Today's goal, and active Play & Mastery launchers | Opens mode-specific tools like Focus Buddy, Boss Arena, Sparring Ring, Quiz Blitz, Roulette, Brain Dump, Energy Map, Time Capsules, and Wardrobe. |
 | **App Controls** | `Settings...`<br>`Exit` | Opens the Settings window or cleanly quits Nova Chat (stopping local `llama-server` automatically). |
 

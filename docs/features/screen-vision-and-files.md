@@ -14,27 +14,43 @@ With Screen Vision turned on, Nova can read error messages, explain charts, walk
 Use any of three quick methods:
 1. Click the **👁 Eye button** right next to the message box (or next to the microphone when listening).
 2. Press **`Ctrl+Alt+V`** from any app.
-3. Right-click the system tray icon → **See screen ▸** and pick your mode:
-   - **Off** — No screen capture.
-   - **Live (see on ask & speech)** *(On-Ask)* — Looks at your screen only when you send a message or speak a question.
-   - **Live Watch (proactive commentary)** — Same as Live, **plus** Nova quietly watches for meaningful screen changes and offers helpful commentary automatically (respecting your cooldown timer).
+3. Right-click the system tray icon → **See screen ▸** to pick your mode, capture area, or quick capture actions:
+   - **Mode:** **Off**, **Live (see on ask & speech)** *(On-Ask)*, or **Live Watch (proactive commentary)** (watches quietly for meaningful screen changes and offers helpful commentary automatically, respecting your cooldown and rate limits).
+   - **Capture area:** **Capture full screen**, **Capture active window only**, or **Capture selected region**.
+   - **Quick actions:** **Snip screen region...** and **Pin current screen** *(flips to **Unpin screen** when active)*.
 
 > **First-time local download:** If you use Nova's local Gemma 4 model, turning on Screen Vision for the first time automatically downloads the matching local vision projector (`mmproj`, **~945 MB**) to `%LOCALAPPDATA%\NovaChat\models`. You only download this once.
+
+### Region Snipping, Pinned Screens, Image Paste & `/see`
+
+- **Snip Screen Region (`See screen ▸ Snip screen region...`):** Opens a translucent crosshair overlay across your monitors (hidden from screen sharing). Drag a rectangle over any chart, formula, error log, or diagram—press **`Esc`** or **right-click** to cancel. Nova immediately attaches that snipped image to your next message and remembers the rectangle if you use **Selected region** mode.
+- **Pin Current Screen (`See screen ▸ Pin current screen`):** Captures your current view once and pins it as a **`📌 Screen pinned ×`** chip above the message box. Now you can switch to another app and keep asking follow-up questions about that pinned screen until you click the **`×`** chip or **Unpin screen**.
+- **Paste or Drag-and-Drop Images (Up to 3):** Press **`Ctrl + V`** to paste a screenshot from your clipboard—or drag and drop `.png`, `.jpg`, `.jpeg`, `.webp`, or `.bmp` files straight onto the message box. A removable **`🖼 N image(s) attached ×`** chip appears above the input box. *(If you press `Enter` with images attached and an empty text box, Nova automatically describes and helps with the attached image(s).)*
+- **Force Screen Attachment (`/see`):** Start any prompt with **`/see`** (for example, `/see check my formatting`)—or send **`/see`** on its own—to guarantee a live screen capture is attached even when *"Only attach screen when prompt asks about it"* is checked.
+- **Online API Notice & Text-Only Fallback:** The first time you send a screenshot or image to an Online API, Nova displays a one-time reminder. If your active API model doesn't support images, Nova retries automatically using text only and notes it at the top of the reply.
 
 ### Customizing Vision in **Settings → Vision**
 
 | Setting | Default | What It Does |
 |---|---|---|
-| **Capture area** | `Full screen` | Choose **Full screen** (the monitor showing your active app) or **Active window only** (sharper text and keeps other windows private). |
-| **Only attach screen when prompt asks about it** | **ON** | Smart filter! Keeps unrelated chats fast by skipping screenshots when your question clearly isn't about your screen (e.g., *"Give me a pasta recipe"*), while attaching your screen whenever you say *"this"*, *"my screen"*, *"this error"*, etc. |
+| **Capture area** | `Full screen` | Choose **Full screen** (the monitor showing your active app), **Active window only** (sharper text and keeps other windows private), or **Selected region** (captures only the rectangular area you snip). |
+| **Capture method** | `Standard capture (Recommended)` | Choose **Standard capture (Recommended)** for compatible desktop capture across all screens and apps, or **Fast direct capture** to capture active windows directly from Windows' compositor (cleaner for covered windows, with automatic desktop fallback). |
+| **Only attach screen when prompt asks about it** | **ON** | Smart filter! Keeps unrelated chats fast by skipping screenshots when your question clearly isn't about your screen (e.g., *"Give me a pasta recipe"*), while attaching your screen whenever you reference it (including multilingual visual cues) or start with **`/see`**. |
 | **Attach before & after frames** | **ON** | If your screen changes mid-sentence while you're typing or speaking, Nova attaches both the "before" and "after" views so it sees what changed! |
 | **Include 1:1 zoomed crop around mouse cursor** | **OFF** | Adds a crisp magnified crop right around where your mouse is pointing—amazing for tiny spreadsheet cells, small UI buttons, or dense code. |
+| **Supplement screenshots with local OS text recognition (OCR)** | **OFF** | Opt-in local OCR powered by Windows' built-in OCR engine (`Windows.Media.Ocr`). Extracts tiny code, numbers, and error text right on your PC to help the model read fine details without uploading extra data. |
 | **Image detail (max edge)** | `1024 px` *(512–1600 px)* | Higher pixels read smaller text better; lower pixels reply faster. |
+| **Online API image detail** | `Auto` | *(Shown for Online APIs)* Choose **Auto**, **Low — faster & cheaper**, or **High — sharper text** to balance token cost and text clarity. |
 | **Live Watch cooldown** | `6 s` *(3–30 s)* | Minimum wait between proactive commentary messages in **Live Watch** mode. |
+| **Custom focus (optional)** | *(Blank, up to 300 chars)* | Tell **Live Watch** exactly what to watch for (e.g., *"Only alert me when a compiler error or new quiz question appears"*). |
+| **Pause Live Watch during fullscreen video or apps** | **ON** | Automatically pauses proactive commentary while watching fullscreen videos, presentations, or playing games. |
+| **Online API min cooldown & hourly cap** | `20 s` *(5–120 s)* / `30/hr` *(5–120/hr)* | *(Shown for Online APIs)* Protects against runaway cloud API costs during proactive **Live Watch** monitoring. |
+| **Privacy guard** | **ON** | Automatically pauses screen capture whenever a sensitive app or private window is active. Customize comma-separated **Excluded apps** (pre-filled with password managers like `1Password`, `Bitwarden`, `KeePass`, `KeePassXC`, `LastPass`, `Dashlane`, `ProtonPass`, `NordPass`, `RoboForm`, `Enpass`) and **Excluded title keywords** (`InPrivate`, `Incognito`, `Private Browsing`, `Private Window`, `.env`, `Password`, `Passkey`, `2FA`, `Authenticator`), with one-click **Reset** buttons. |
+| **Local vision projector (`mmproj`)** | Auto-resolved | Automatically matches the built-in Gemma 4 projector or a compatible local projector for custom GGUF models (preventing crashes from mismatched projectors). Click **Choose mmproj file...** to pick a specific `.gguf` projector manually, or **Reset to auto**. |
 
 ### Privacy Guarantee
-- Captured frames live **only in your PC's memory (RAM)** and are discarded right after the reply—they are never written to disk.
-- Nova Chat's own floating overlay is excluded from every capture so Nova never gets confused by its own window.
+- Captured frames and local OCR text live **only in your PC's memory (RAM)** and are discarded right after the reply—they are never written to disk or saved to chat history.
+- Nova Chat's own floating overlay (including the region-snip overlay) is excluded from every capture, and **Privacy Guard** pauses capture automatically for password managers and private windows.
 
 ---
 

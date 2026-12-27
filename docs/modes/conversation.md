@@ -50,8 +50,8 @@
    - **Want to pause listening** during small talk? Press **`Ctrl+Alt+M`** (or click **🎤**).
 2. **Need Nova to see a shared slide, chart, or coding prompt?**
    - Click the **👁 Eye** button next to the mic (or press **`Ctrl+Alt+V`**).
-   - Nova now sees both what the other person says **and** what's displayed on your screen!
-   - *(Tip: In **Settings → Vision**, turning on **Active window only** focuses Nova sharply on your call or browser window.)*
+   - Nova now sees both what the other person says **and** what's displayed on your screen! Start a typed question with **`/see`** to force attaching the screen, or use **See screen ▸ Snip screen region...** / **Pin current screen** to lock onto a specific slide or prompt.
+   - *(Tip: In **Settings → Vision**, turning on **Active window only** focuses Nova sharply on your call or browser window, and **Privacy Guard** automatically pauses capture if you open a password manager or private window.)*
 3. **Click right through Nova:** Tap **`Alt`** to turn on **Click-through** so you can click Zoom/Teams controls, scroll slides, or type notes behind Nova while glancing at its talking points.
 4. **Glance back at an earlier answer:** Press **`Shift + Up`** / **`Shift + Down`** to step through earlier replies without touching the mouse.
 5. **Need to tuck Nova away for a moment?** Tap **`Ctrl`** to slide it cleanly off-screen—listening continues in the background—and tap **`Ctrl`** again to slide it back.

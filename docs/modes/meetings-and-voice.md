@@ -2,7 +2,7 @@
 
 > **Shelf:** Core Workspaces &nbsp;|&nbsp; **Best For:** Hands-free voice conversations, automatic 6-section Meeting Notes, floating Live Captions (with optional real-time translation), and hearing Nova's replies read aloud.
 
-**Meetings & Voice** turns Nova Chat into a complete private audio suite—all powered by on-device Whisper speech recognition and offline Windows voices.
+**Meetings & Voice** turns Nova Chat into a complete private audio suite—all powered by on-device Whisper speech recognition, Windows built-in voices, and optional offline **Kokoro AI** neural voices.
 
 ---
 
@@ -13,7 +13,7 @@
 | **Hands-Free Speech (`Ctrl+Alt+M`)** | **Automatic (Managed)** — Uses **Speech** or **Speech only** (Typing-only is hidden). You can freely switch between **PC audio** and **Microphone**. |
 | **Record Meeting (Auto Meeting Notes)** | **Available** — Transcribes up to **3 hours** of PC audio in memory and generates structured 6-section meeting minutes in a fresh chat. |
 | **Floating Live Captions (+ Translation)** | **Available** — 3-line click-through subtitle bar with optional live translation into 11 languages. |
-| **Read Replies Aloud (`Ctrl+Alt+S`)** | **Available** — Reads Nova's replies out loud offline using Windows voices, with adjustable speed and built-in echo protection. |
+| **Read Replies Aloud (`Ctrl+Alt+S`)** | **Available** — Reads Nova's replies out loud 100% offline using Windows voices or optional **Kokoro AI** neural voices (53 voices across 9 languages), with live preview, adjustable speed, and built-in echo protection. |
 | **Model Chaining, Dynamic Positioning & Screen-Share Hiding** | **Available** — Works just like Everyday Chat. |
 
 *(Default Persona: Sharp, structured meeting and voice assistant—great at extracting decisions, key takeaways, and action items with owners.)*
@@ -67,10 +67,11 @@ Need real-time subtitles for a fast speaker, noisy video, or foreign-language ca
 
 Want a natural back-and-forth voice assistant while your hands are busy?
 
-1. **Choose your voice & speed:**
+1. **Choose your voice engine, voice & speed:**
    - Open **Settings → Voice**.
    - Check **Read replies aloud**.
-   - Pick your favorite installed Windows **Voice** (or `System default`).
+   - Choose **System voice** (any installed Windows voice or `System default`) or **Kokoro AI (Local Neural)** (click **Install Kokoro** once for ~135 MB to unlock **53 offline neural voices across 9 languages** with a language filter).
+   - Click **▶ Test voice** to preview how it sounds right inside Settings.
    - Adjust **Speed** from **`-2` (Very slow)** to **`+2` (Very fast)** (`0` = Normal).
    - Click **Save**.
 2. **Choose your audio source:**

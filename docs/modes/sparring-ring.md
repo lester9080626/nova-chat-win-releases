@@ -12,7 +12,7 @@
 |---|---|
 | **Sparring Partner** | **Automatic (Managed)** — 6 built-in realistic scenarios + Custom Scenario, 3 difficulty levels, and graded 0–100 scorecards (`S`–`D` rank). |
 | **Speech Coach HUD & Weekly Stats** | **Automatic (Managed)** — Quiet floating HUD tracks your words-per-minute (WPM), filler words (`um, uh, like...`), and rambling alerts in real time. |
-| **Speech (Microphone) & Read Replies Aloud** | **Automatic (Managed)** — Locked to your **Microphone** with **Read Replies Aloud** ON so you practice genuinely out loud—complete with instant **voice barge-in** if you interrupt your opponent! |
+| **Speech (Microphone) & Read Replies Aloud** | **Automatic (Managed)** — Locked to your **Microphone** with **Read Replies Aloud** ON (using Windows voices or optional offline **Kokoro AI** neural voices) so you practice genuinely out loud—complete with instant **voice barge-in** if you interrupt your opponent! |
 | **Devil's Advocate** | **Available** — 3-round structured debate against an AI Prosecutor + Neutral Judge to expose blind spots before big decisions. |
 | **Reference Files, Live Captions (with filler highlighting!), Screen Vision, Meeting Notes, XP & Loot, Achievements, Model Chaining** | **Available** — Upload your real pitch deck, offer letter, or RFC so your opponent challenges your actual numbers! |
 

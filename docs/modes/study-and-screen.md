@@ -29,11 +29,14 @@
    - *"Walk me through step 3 of the equation on my screen without giving away the final answer yet."*
    - *"Explain what this diagram shows in simple terms."*
    - *"Why is this Excel formula returning `#VALUE!`?"*
-4. **Reading tiny text or dense diagrams?**
-   - Open **Settings → Vision** → check **Include 1:1 zoomed crop around mouse cursor** and click **Save**. Now point your mouse right at the tiny formula or chart label when you press `Enter`!
-   - Prefer Nova to focus only on your study app (and ignore your other windows)? Select **Active window only** in **Settings → Vision**.
+4. **Reading tiny text, snipping a diagram, or pinning a problem:**
+   - **Snip a specific region:** Right-click the tray icon → **See screen ▸ Snip screen region...** and drag around just the diagram, equation, or slide area you want Nova to inspect.
+   - **Pin a slide while switching apps:** Right-click the tray icon → **See screen ▸ Pin current screen** so Nova keeps referencing that frame even after you open your notes (`📌 Screen pinned ×`).
+   - **Paste or drop images directly:** Press **`Ctrl + V`** or drag up to **3 images** onto the message box to ask about screenshots or photos of handwritten notes.
+   - **Force screen capture anytime:** Start your prompt with **`/see`** to guarantee Nova looks at your screen even if smart filtering would otherwise skip it.
+   - **Tiny formulas or code:** Open **Settings → Vision** to enable **Include 1:1 zoomed crop around mouse cursor** or **Supplement screenshots with local OS text recognition (OCR)**, or pick **Active window only** / **Selected region** for sharper focus.
 5. **Want proactive study tips as you flip slides?**
-   - Right-click the tray icon → **See screen ▸** → **Live Watch (proactive commentary)**. Nova watches quietly for screen changes and offers helpful hints automatically.
+   - Right-click the tray icon → **See screen ▸** → **Live Watch (proactive commentary)**. You can even set a **Custom focus** rule in **Settings → Vision** (e.g., *"Only alert me when a new quiz question or compiler error appears"*), and Live Watch pauses automatically during fullscreen videos.
 
 ---
 
@@ -84,6 +87,8 @@ Nova includes a full **SM-2 Spaced Repetition** flashcard engine—the same memo
 | Action | Shortcut / Command |
 |---|---|
 | Turn Live Screen Vision On / Off | **`Ctrl + Alt + V`** |
+| Always Attach Screen for One Message | Start with **`/see`** |
+| Paste Screenshot / Image Into Chat | **`Ctrl + V`** *(up to 3 images)* |
 | Explain Highlighted Text (Quick Ask) | **`Ctrl + Alt + Q`** |
 | Turn Latest Reply Into Flashcards | Type **`/quiz`** |
 | Click-Through / Slide Hide | **`Alt`** / **`Ctrl`** *(tap alone)* |

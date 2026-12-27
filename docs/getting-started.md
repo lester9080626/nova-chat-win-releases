@@ -9,7 +9,7 @@ This guide takes you from downloading Nova Chat to having your first conversatio
 | Requirement | Details |
 |---|---|
 | **Operating System** | **Windows 10 or Windows 11 (64-bit / x64)**. To hide Nova Chat from screen sharing and screenshots, you need **Windows 10 version 2004 or newer** (or any Windows 11 version). |
-| **Disk Space** | **~5 GB** for the default local AI model (plus **~190 MB** if you turn on Speech, and **~945 MB** if you turn on local Screen Vision). If you use an **Online API** instead of the local model, Nova Chat takes less than 150 MB. |
+| **Disk Space** | **~5 GB** for the default local AI model (plus **~190 MB** if you turn on Speech, **~945 MB** if you turn on local Screen Vision, and **~135 MB** if you install optional Kokoro AI neural voices). If you use an **Online API** instead of the local model, Nova Chat takes less than 150 MB. |
 | **Memory (RAM) / Graphics** | **8 GB RAM** minimum for running the local AI on CPU. A graphics card (NVIDIA, AMD, or Intel) with **6 GB+ VRAM** makes replies much faster automatically via Vulkan. |
 | **Audio (Optional)** | Any speakers/headphones (to listen to PC audio) or any microphone (to speak to Nova). |
 | **Internet** | Needed only for downloading Nova Chat, first-time local model downloads, updates, or if you choose an Online API. Once set up locally, Nova Chat works **100% offline**. |
@@ -27,7 +27,7 @@ Every release on the [Nova Chat for Windows Releases page](https://github.com/le
 
 ### Step-by-Step Installation (Installer)
 
-1. Download **`NovaChat-1.9.4-win-x64-setup.exe`** (or the latest version) from the Releases page.
+1. Download **`NovaChat-1.9.6-win-x64-setup.exe`** (or the latest version) from the Releases page.
 2. Double-click the downloaded `.exe` file.
 3. **If Windows SmartScreen appears ("Windows protected your PC"):**
    Nova Chat is an independent release and is not yet code-signed with a commercial Windows certificate, so Windows shows a standard warning on first run.

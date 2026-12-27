@@ -13,14 +13,14 @@ Nova Chat is built **local-first**: by default, your conversations, voice, docum
 | **Voice & Speech (Whisper)** | Transcribed 100% locally in memory—**audio is never saved to disk**. | Still transcribed 100% locally on your PC; only the resulting text is sent as your message. |
 | **Live Captions** | Runs locally in memory; **never written to disk**. | If you enable **Translate captions to**, caption lines are sent to your API for translation (after a one-time warning). |
 | **Meeting Notes** | Audio is transcribed in memory only (max 3 hours) and summarized locally. | Only the summarized transcript chunks go to your API. Full transcripts are **not** saved unless you check **Save full transcript**. |
-| **Live Screen Vision** | Screenshots exist **only in RAM** and are discarded immediately after the reply. Nova Chat's own overlay is excluded. | Screenshots are sent to your vision-capable API only when Vision is ON and relevant. |
+| **Live Screen Vision** | Screenshots, snipped/pinned frames, pasted images, and optional local OS OCR text exist **only in RAM** and are discarded immediately after the reply. Nova Chat's own overlay is excluded, and **Privacy Guard** pauses capture for password managers and private windows. | Screenshots/images are sent to your vision-capable API only when Vision or attachments are active (after a **one-time cloud warning**). **Privacy Guard** still skips sensitive apps and private windows, and Live Watch enforces configurable API cooldown & hourly caps. |
 | **Activity Tracking & Ask My Day** | **Off by default.** Requires your explicit consent. Stored only on your PC (auto-expires after 30 days by default). | Still stored locally; only sent when you explicitly ask about your activity (`/analyze`, `/askday`, or Smart Intent)—and Nova shows a **one-time cloud warning** first. |
-| **Read Replies Aloud** | Uses Windows' built-in offline voices (`System.Speech`). Nothing leaves your PC. | Still 100% offline on Windows. |
+| **Read Replies Aloud** | Uses Windows' built-in offline voices (`System.Speech`) or optional 100% offline **Kokoro-82M** local neural voices (`sherpa-onnx`). Nothing leaves your PC. | Still 100% offline on Windows. |
 | **API Keys** | Not used. | Encrypted using **Windows DPAPI** tied exclusively to your Windows user account. |
 
 ### When Does Nova Chat Use the Internet?
 With the Local AI selected, Nova Chat only connects to the internet for:
-1. Downloading `llama.cpp`, the Gemma 4 model, the optional Vision projector (`mmproj`), and Whisper speech models (from GitHub / Hugging Face / winget) on first setup.
+1. Downloading `llama.cpp`, the Gemma 4 model, the optional Vision projector (`mmproj`), Whisper speech models, and (if you opt in) the optional Kokoro-82M neural voice model (~135 MB) from GitHub / Hugging Face / winget.
 2. Checking GitHub Releases for a newer Nova Chat version when you open **Settings**.
 
 ---
@@ -36,6 +36,7 @@ All personal files live inside **`%LOCALAPPDATA%\NovaChat\`**:
 | `usersettings.json` | All your preferences, shortcuts, mode settings, and DPAPI-encrypted API keys |
 | `chats/` | One `.json` file per saved conversation (written atomically so crashes can't corrupt chats) |
 | `models/` | Downloaded local AI `.gguf` models, the vision `mmproj`, and Whisper `.bin` speech models |
+| `tts/kokoro/` | Optional downloaded **Kokoro-82M** local neural voice model (~135 MB; only created if you install Kokoro in **Settings → Voice**) |
 | `llama.cpp/` | Local `llama-server` engine (if installed via GitHub fallback) |
 | `activity/` | Daily local activity logs (only created if you opt into Activity Tracking) |
 | `focus-sessions.jsonl` | Timing summaries for Focus Buddy sessions (stores durations & counts only—no app names or window titles) |
@@ -52,6 +53,7 @@ All personal files live inside **`%LOCALAPPDATA%\NovaChat\`**:
 - **Delete individual or all chats:** Right-click tray icon → **Chats ▸** → **Manage chats...** → select chats (`Ctrl+A` for all) → **Delete**.
 - **Delete all Activity Tracking logs:** Open **Settings → Activity** → click **Delete all activity data**.
 - **Delete the local ~5 GB AI model to free disk space:** Open **Settings → AI model** → click **Delete model**.
+- **Delete the optional ~135 MB Kokoro neural voice model:** Open **Settings → Voice** → select **Kokoro AI (Local Neural)** → click **Delete model**.
 
 ---
 

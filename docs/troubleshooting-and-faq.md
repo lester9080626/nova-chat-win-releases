@@ -73,11 +73,24 @@ Your progress is saved as a `.part` file! Reopen Setup (or **Settings → AI mod
 - In speech-capable modes, check **Settings → Input** and make sure Input mode is set to **Speech** or **Speech only** (not **Typing**).
 
 ### Nova Chat keeps replying to its own Read Aloud voice!
-Nova has a built-in echo guard when both **Read replies aloud** and **Listen to PC audio** are on, but very loud speakers feeding back into a desk microphone can still be picked up. Use headphones when combining **Microphone** listening with **Read replies aloud**, or press **`Ctrl+Alt+S`** to stop speaking anytime.
+Nova has a built-in echo guard when both **Read replies aloud** (System or Kokoro voices) and **Listen to PC audio** are on, but very loud speakers feeding back into a desk microphone can still be picked up. Use headphones when combining **Microphone** listening with **Read replies aloud**, or press **`Ctrl+Alt+S`** to stop speaking anytime.
+
+### Kokoro AI neural voices won't play or preview yet
+- **Kokoro AI (Local Neural)** requires a one-time ~135 MB offline model download. Open **Settings → Voice**, select **Kokoro AI (Local Neural)**, and click **Install Kokoro** (or **Resume download** if an earlier download was cancelled).
+- Until Kokoro is installed, Read Replies Aloud automatically falls back to Windows' built-in voice so replies still speak reliably.
 
 ---
 
 ## Screen Vision, Files & Modes
+
+### Screen Vision says *"Paused for privacy"*
+Nova's **Privacy Guard** is ON by default and automatically pauses screen capture whenever a password manager (like 1Password, Bitwarden, KeePassXC, etc.) or a private browsing / sensitive window (`InPrivate`, `Incognito`, `.env`, `Password`, `2FA`) is in the foreground. Switch away from the sensitive window to resume, or edit the excluded lists in **Settings → Vision → Privacy guard**.
+
+### Custom local model says no matching vision projector (`mmproj`) was found
+To avoid crashing `llama-server` with a mismatched projector, Nova checks that your local `mmproj` matches your active `.gguf` model. Open **Settings → Vision** → **Local vision projector (mmproj)** and click **Choose mmproj file...** to point to the projector built for your model—or switch to an Online vision API.
+
+### My active model answered without seeing my screenshot or attached image
+If your active Online API or local model doesn't support vision/images, Nova automatically retries your question using text only and displays a short notice at the top of the reply. Switch to a vision-capable model (like the default local Gemma 4 + `mmproj`, GPT-4o, Claude, or Gemini) to inspect images.
 
 ### I don't see a feature (like Boss Arena, Focus Buddy, or Quiz Me)
 Nova filters menus and Settings tabs to match your **Active Mode** so things stay clean.
@@ -89,7 +102,7 @@ Nova filters menus and Settings tabs to match your **Active Mode** so things sta
 - Check **Settings → Files** to confirm **Base AI model — Read uploaded files** is checked.
 
 ### Flow Radar timers or Brain Dump shortcut didn't save in Settings → Shortcut
-In v1.9.4, if you customize **Brain Dump shortcut**, **Where Was I? away (min)**, **Energy check-in interval**, or **Golden Window alerts** on the **Shortcut** page, switch briefly to **All Features** or **Companion Lounge** when clicking **Save** so those four fields persist reliably across restarts.
+If you customize **Brain Dump shortcut**, **Where Was I? away (min)**, **Energy check-in interval**, or **Golden Window alerts** on the **Shortcut** page, switch briefly to **All Features** or **Companion Lounge** when clicking **Save** so those four fields persist reliably across restarts.
 
 ---
 
