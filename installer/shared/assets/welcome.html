@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>Welcome to Nova Chat</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1c1b29;
+      --muted: #52506a;
+      --accent: #5239c7;
+      --border: rgba(82, 57, 199, 0.2);
+      --card-bg: rgba(102, 76, 219, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f2f1fa;
+        --muted: #b7b5ce;
+        --accent: #a88bff;
+        --border: rgba(168, 139, 255, 0.24);
+        --card-bg: rgba(168, 139, 255, 0.1);
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 16px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text);
+      background: transparent;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 640px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+    h2 {
+      margin: 18px 0 6px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 650;
+      color: var(--accent);
+    }
+    h3 {
+      margin: 12px 0 4px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    p {
+      margin: 0 0 10px;
+    }
+    p.subtitle {
+      margin: 0 0 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    p.meta {
+      margin: 0 0 4px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+    }
+    li {
+      margin: 0 0 6px;
+    }
+    .note {
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      color: var(--text);
+      font-size: 12.5px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Welcome to Nova Chat</h1>
+    <p class="subtitle">Published by VLT</p>
+    <p>Your local-first AI desktop companion. Run models privately on your own device or connect your own online AI provider.</p>
+    <ul>
+      <li>Installs the Nova Chat desktop application.</li>
+      <li>Lets you optionally queue local AI, neural voice, and speech add-ons for first launch.</li>
+      <li>Keeps your existing chats, settings, and downloaded models safe when upgrading.</li>
+    </ul>
+  </main>
+</body>
+</html>

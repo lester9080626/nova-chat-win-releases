@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>Nova Chat Installation Complete</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1c1b29;
+      --muted: #52506a;
+      --accent: #5239c7;
+      --border: rgba(82, 57, 199, 0.2);
+      --card-bg: rgba(102, 76, 219, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f2f1fa;
+        --muted: #b7b5ce;
+        --accent: #a88bff;
+        --border: rgba(168, 139, 255, 0.24);
+        --card-bg: rgba(168, 139, 255, 0.1);
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 16px 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text);
+      background: transparent;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 640px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+    h2 {
+      margin: 18px 0 6px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 650;
+      color: var(--accent);
+    }
+    h3 {
+      margin: 12px 0 4px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    p {
+      margin: 0 0 10px;
+    }
+    p.subtitle {
+      margin: 0 0 14px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+    }
+    p.meta {
+      margin: 0 0 4px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+    }
+    li {
+      margin: 0 0 6px;
+    }
+    .note {
+      margin-top: 14px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      color: var(--text);
+      font-size: 12.5px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Nova Chat Is Ready</h1>
+    <p class="subtitle">Published by VLT</p>
+    <p>Nova Chat has been installed and is ready to open from your Applications folder or Spotlight.</p>
+    <ul>
+      <li><strong>Optional Add-Ons:</strong> If you selected Local AI Engine, Gemma 4, Kokoro-82M neural voices, or Whisper speech during installation, Nova Chat will automatically start downloading them with pause and resume support the first time you open the app.</li>
+      <li><strong>Your Data Stays Local:</strong> Chats, settings, and downloaded models are stored in <code>~/Library/Application Support/NovaChat</code> and remain preserved across upgrades.</li>
+      <li><strong>Flexible Anytime:</strong> You can switch between local models and your own online AI provider (OpenAI, Claude, Gemini, Groq, OpenRouter, Ollama, or LM Studio) anytime in Settings.</li>
+    </ul>
+    <div class="note">
+      Need help getting started? Visit <a href="https://nova-chat.ai-sandbox.win">https://nova-chat.ai-sandbox.win</a>.
+    </div>
+  </main>
+</body>
+</html>

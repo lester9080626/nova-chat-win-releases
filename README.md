@@ -50,6 +50,13 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.9.8
+
+| Area | What changed |
+|---|---|
+| **5-Step Guided Installers (Windows & macOS)** | Revamped the Windows Inno Setup installer and added a native non-relocatable macOS `.pkg` installer (with `.dmg` kept for legacy `<= v1.9.7` updates) featuring **Welcome**, plain-language **EULA & Privacy Summary**, **Per-User / All-Users Scope**, **Opt-In Add-Ons** (unchecked by default), and **Summary** steps. |
+| **First-Launch Add-On Handoff & Safe Uninstall** | Selected add-ons (**llama.cpp**, **Gemma 4 E4B**, **Kokoro-82M Voices**, and **Whisper Speech**) queue automatically on first launch with pause/resume, minimal installs avoid repeated setup popups, fresh-install startup choices preserve existing upgrade settings, and Windows uninstall keeps user data safe by default. |
+
 ### v1.9.7
 
 | Area | What changed |
