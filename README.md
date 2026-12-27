@@ -50,6 +50,13 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.9.6
+
+| Area | What changed |
+|---|---|
+| **Screen Vision Upgrades & Capture Method** | Added **Snip Screen Region…**, **Pin Current Screen**, chat image attachments (up to 3), optional local OS OCR, **Privacy Guard** (pauses capture for password managers and private windows), Live Watch focus goals and API caps, custom `mmproj` projector selection, and a **Capture method** toggle (**Standard / Quiet capture** vs. **Fast direct capture**) in **Settings → Vision**. |
+| **Kokoro AI Neural Voices (Read Replies Aloud)** | Added optional 100% offline **Kokoro-82M** neural voices (53 voices across 9 languages) in **Settings → Voice** with on-demand install/resume/delete, language filtering, live **▶ Test voice** preview, multi-sentence playback, instant stop, and echo protection. |
+
 ### v1.9.5
 
 | Area | What changed |
