@@ -50,6 +50,13 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v1.9.9
+
+| Area | What changed |
+|---|---|
+| **Solve-First Snap & Explain & Direct Vision Prompts** | Restructured **Snap & Explain** so the screenshot acts as the primary prompt—directly solving or answering visible questions, problems, coding tasks, and errors across modes (including **Conversation** mode)—while separating normal user prompts with **Screen Vision**, placing images/OCR before your question, and obeying your active **Settings → Instructions** instead of defaulting to describing the screen. |
+| **Chain Model Vision Routing** | Routed screenshots and frames from **Live (On-Ask)**, `/see`, pasted/dropped images, pinned screens, region snips, and **Snap & Explain** to the first (furthest upstream) **Chain Model** with clean visual handoff to downstream models and automatic fallback to the base model when needed (while keeping **Live Watch** on the base model and sending all screenshots to the base model when no chain models are configured). |
+
 ### v1.9.8
 
 | Area | What changed |
