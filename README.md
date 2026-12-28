@@ -50,6 +50,13 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v2.0.0
+
+| Area | What changed |
+|---|---|
+| **Unified Windows & macOS UI/UX Redesign** | Redesigned the Windows app to match macOS's visual language and interactions: `#1E1B2D` dark-purple `20px` rounded composer pill with vector Send arrow, top-right **Markdown \| Plain text** segmented switch, vertically stacked reply navigation arrows, message action tooltips, floating per-code-block **Copy** hover chips, and rounded Vision chips/badges. |
+| **Rounded Controls & Redesigned Dialogs** | Upgraded Windows dialogs app-wide with rounded `8px` primary/secondary/destructive buttons, rounded choice/toggle pills, rounded input frames with focus rings, and macOS-style Eyebrow / Title / Subtitle headers across **Settings** (`960×700` with rounded navigation rail), **Mode Picker**, **Chats**, and **First-Time Setup**, keeping every mode and feature intact. |
+
 ### v1.9.9
 
 | Area | What changed |
