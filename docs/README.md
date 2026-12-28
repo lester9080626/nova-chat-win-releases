@@ -1,6 +1,6 @@
 # Nova Chat for Windows — Complete User Guide
 
-> **Version:** v2.0.0 &nbsp;|&nbsp; **Platform:** Windows 10 & Windows 11 (64-bit) &nbsp;|&nbsp; **Owned by VLT**
+> **Version:** v2.0.1 &nbsp;|&nbsp; **Platform:** Windows 10 & Windows 11 (64-bit) &nbsp;|&nbsp; **Owned by VLT**
 
 Welcome to the official **Nova Chat** user documentation for Windows! Whether you just installed Nova Chat for the first time or want to master every one of its **11 App Modes**, this guide walks you through everything in plain, everyday language—no technical background required.
 
