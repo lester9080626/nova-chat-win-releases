@@ -34,7 +34,7 @@ Because **All Features** lets you mix and match freely, you can build your own d
    - **Settings → Voice:** Pick a Windows **System voice** or install optional offline **Kokoro AI (Local Neural)** voices (53 voices across 9 languages), preview with **▶ Test voice**, and set speed for Read Replies Aloud.
    - **Settings → Files:** Upload your documents and adjust your **Source budget** (`12,000–48,000 chars`) and per-model file access.
    - **Settings → Activity & Focus:** Opt into local Activity Tracking, configure Focus Buddy nudges, and set your Morning Brief time.
-   - **Settings → AI model:** Optionally add up to **6 chained models** under **More models (optional)**—including automatic entry-stage Chain Model vision routing!
+   - **Settings → AI model:** Optionally add up to **6 chained models** under **More models (optional)**—including **Chain flow** vision routing (**Message + previous reply** or **Previous reply only**)!
 5. **Save & go:** Click **Save**. Everything stays remembered across restarts!
 
 ---
