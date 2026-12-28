@@ -50,6 +50,13 @@ The Windows app is built with **C# / Windows Forms on .NET 10**. By default it r
 
 ## What's New
 
+### v2.0.1
+
+| Area | What changed |
+|---|---|
+| **Chain Vision & Snap & Explain Routing** | Aligned **Chain flow** across Windows and macOS so **Message + previous reply** sends your message and screenshots (including **See Screen**, pasted images, pinned frames, and **Snap & Explain**) to every chain model and the base model, while **Previous reply only** sends them strictly to the first model only. |
+| **Cloud Warnings, Mixed Chains & Settings Copy** | Updated Online API vision warnings and local vision readiness checks for all vision-receiving stages, allowed mixed online+local chains to proceed cleanly, refined text-only retry handoffs, and aligned Settings **Chain flow** descriptions on both platforms. |
+
 ### v2.0.0
 
 | Area | What changed |
