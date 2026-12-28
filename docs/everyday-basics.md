@@ -10,17 +10,17 @@ Nova Chat is designed as a sleek, distraction-free overlay that floats at the to
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│  [Show prompt ▾]                                                        [▲]  │
+│  [Show prompt ▾]                                     [Markdown | Plain text] │
 │  ┌────────────────────────────────────────────────────────┐                  │
-│  │ Responder  •  2:15 PM                                  │                  │
-│  │ Here is your latest reply. Long replies scroll right   │                  │
+│  │ Responder  •  2:15 PM                                  │             [▲]  │
+│  │ Here is your latest reply. Long replies scroll right   │             [▼]  │
 │  │ inside this translucent bubble.                        │                  │
 │  │                                             [📋] [↻]   │                  │
-│  └────────────────────────────────────────────────────────┘             [▼]  │
+│  └────────────────────────────────────────────────────────┘                  │
 │ ──────────────────────────────────────────────────────────────────────────── │
-│  ┌─────────────────────────────────────────────────────────┐                 │
-│  │ Type your message...                                    │ [👁] [🎤] [➤]   │
-│  └─────────────────────────────────────────────────────────┘                 │
+│  ╭─────────────────────────────────────────────────────────╮                 │
+│  │ Write something…                                        │ [👁] [🎤] [➤]   │
+│  ╰─────────────────────────────────────────────────────────╯                 │
 │  Press Enter to send  •  Shift + Enter for a new line    ● Hidden from...    │
 └──────────────────────────────────────────────────────────────────────────────┘
        ▲                                                              ▲
@@ -29,14 +29,16 @@ Nova Chat is designed as a sleek, distraction-free overlay that floats at the to
 
 ### Key Controls Explained
 - **Show / Hide Prompt (`Show prompt ▾` / `Hide prompt ▴`):** Nova keeps the window uncluttered by showing only the latest reply by default. Click **Show prompt ▾** whenever you want to glance back at the exact message you sent.
-- **Reply Navigation Arrows (`▲` / `▼`):** Appear automatically once a chat has 2 or more turns. Click them—or press **`Shift+Up`** / **`Shift+Down`** from any app—to step backward and forward through earlier replies in the current chat without opening another window.
-- **In-Bubble Action Icons (`📋` Copy & `↻` Retry):**
-  - Click **Copy** (bottom-right of any bubble) to copy the message text; it flips to a checkmark briefly to confirm.
+- **Reply Format Switch (`Markdown | Plain text`):** Located at the top-right of the chat window (synced with **Markdown formatting** in the tray menu). Click **Markdown** or **Plain text** anytime to switch how the current and future replies are displayed immediately.
+- **Reply Navigation Arrows (`▲` / `▼`):** Appear stacked vertically centered at the edge of the reply area once a chat has 2 or more turns. Click them—or press **`Shift+Up`** / **`Shift+Down`** from any app—to step backward and forward through earlier replies in the current chat without opening another window.
+- **In-Bubble Action Icons (`📋` Copy & `↻` Retry) & Code-Block Copy Chips:**
+  - Hover over message action buttons to see clear tooltips (**`Copy`**, **`Copied`**, **`Retry`**). Click **Copy** (bottom-right of any bubble) to copy the message text; it flips to a checkmark briefly to confirm.
+  - Hover over any Markdown **code block** to reveal a floating rounded **Copy** chip right on that block (flips to **Copied** when clicked).
   - Click **Retry** (Responder bubbles only) to regenerate Nova's last answer.
-  - **Right-click any bubble** for `Copy reply`, `Copy code block` (great for Markdown code snippets), and `Regenerate reply`.
-- **Eye Button (`👁` — See Screen) & Image Chips:** Shown in modes with Screen Vision. One click toggles Live Screen Vision on or off. In Vision-enabled modes, you can also paste screenshots (**`Ctrl+V`**) or drag and drop up to **3 images** (`.png`, `.jpg`, `.jpeg`, `.webp`, `.bmp`) directly onto the message box—removable chips (like `🖼 1 image attached ×` or `📌 Screen pinned ×`) appear right above the input box.
+  - **Right-click any bubble** for `Copy reply`, `Copy code block`, and `Regenerate reply`.
+- **Unified Rounded Composer, Eye Button (`👁`) & Vision Pills:** The floating dark-purple rounded composer pill (`Write something…`) houses the crisp vector **Send / Stop** button alongside mode controls. In Vision-enabled modes, click **👁** to toggle Live Screen Vision, or paste screenshots (**`Ctrl+V`**) / drag and drop up to **3 images** (`.png`, `.jpg`, `.jpeg`, `.webp`, `.bmp`) directly onto the message box—rounded removable pills (like `🖼 1 image attached ×` or `📌 Screen pinned ×`) appear right above the input box.
 - **Microphone Button (`🎤`):** Shown in speech-enabled modes when Input is set to **Speech** or **Speech only**. Click (or press **`Ctrl+Alt+M`**) to toggle live listening on or off.
-- **Send / Stop Button (`➤` / `■`):** Click **`➤`** (or press **`Enter`**) to send. While Nova is generating a reply, this button turns into a square **Stop** button—click it or press **`Esc`** to stop mid-reply cleanly.
+- **Send / Stop Button (`➤` / `■`):** Click the vector **`➤`** arrow (or press **`Enter`**) to send. While Nova is generating a reply, this button turns into a square **Stop** button—click it or press **`Esc`** to stop mid-reply cleanly.
 - **Screen-Share Status Pill (bottom-right):**
   - 🟢 **`Hidden from screen sharing`** — Confirmed hidden from Zoom, Teams, Meet, Discord, OBS, and Snipping Tool.
   - 🔴 **`Visible in screen sharing`** — Screen-share hiding is unchecked in the tray menu.
@@ -101,9 +103,9 @@ Nova gives you three effortless ways to work alongside it without ever fighting 
 
 ## 4. Formatting Replies: Plain Text vs. Markdown
 
-- Right-click the tray icon and toggle **Markdown formatting**.
-  - **Checked (Markdown):** Displays headings, **bold**, *italic*, clickable `http://`/`https://` web links, bulleted/numbered/task lists, block quotes, shaded code blocks, and formatted tables.
-  - **Unchecked (Plain text, Windows default):** Shows clean plain text with no Markdown symbols.
+- Click the **`Markdown | Plain text`** segmented switch at the top-right of the chat window—or right-click the tray icon and toggle **Markdown formatting** (both stay synced).
+  - **Markdown:** Displays headings, **bold**, *italic*, clickable `http://`/`https://` web links, bulleted/numbered/task lists, block quotes, shaded code blocks with hover **Copy** chips, and formatted tables.
+  - **Plain text (Windows default):** Shows clean plain text with no Markdown symbols.
 - Switching updates the current reply **instantly** (even mid-stream!) and tells Nova which format to use for future replies.
 
 ---
@@ -115,7 +117,7 @@ Every conversation you start is saved automatically on your PC (`%LOCALAPPDATA%\
 ### Opening **Manage Chats**
 Right-click the tray icon → **Chats ▸** → **Manage chats...**.
 
-Inside the **Chats** window, you can:
+Inside the **Your chats** window (action bar: **Delete**, **Export…**, **Rename**, **Close**, **Open**), you can:
 - **Search everything:** Type in the top search bar (`Search titles and messages…`) to filter instantly across both chat titles and every message inside them.
 - **Open a chat:** Double-click any chat (or select it and click **Open** / press **`Enter`**) to resume right where you left off. The currently open chat is marked with a **`●`**.
 - **Rename a chat:** Select a chat and click **Rename** (or press **`F2`**). Clear the name and confirm to revert to its first-message title.

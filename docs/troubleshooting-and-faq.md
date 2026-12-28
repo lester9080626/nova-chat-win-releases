@@ -40,7 +40,8 @@ Change the shortcut to a key combination (like `Ctrl+Alt+T` or `F8`) in **Settin
 ## Local AI & Online APIs
 
 ### The chat says *"Setup isn't finished yet"* or *"llama-server.exe was not found"*
-1. Open **Settings → AI model** and click **Install** to finish installing `llama.cpp` and the local model.
+If you completed a **minimal install** (leaving optional AI add-ons unchecked in the 5-step installer), Nova intentionally opens straight into chat without nagging you with a 5 GB download popup. Whenever you're ready:
+1. Open **Settings → AI model** and click **Install** to download `llama.cpp` and the default local model (`Gemma 4 E4B`).
 2. Prefer not to download the 5 GB model? Switch to **Online API** on that same page and plug in an OpenAI, Claude, Gemini, OpenRouter, or Groq key.
 
 ### The local model download stopped halfway
@@ -84,7 +85,7 @@ Nova has a built-in echo guard when both **Read replies aloud** (System or Kokor
 ## Screen Vision, Files & Modes
 
 ### Snap & Explain says to turn on See screen first (local model)
-When you run Nova's local AI model and **See screen** has not been turned on yet in the current session, the local `llama-server` starts without the vision projector (`mmproj`) loaded. Click the **👁 Eye** button (or press **`Ctrl+Alt+V`**) once to download/enable local vision support—after that, **Snap & Explain (`Ctrl+Alt+E`)** works even if you switch See screen back off. *(If you use a vision-capable Online API, Snap & Explain works immediately without turning on See screen.)*
+When your local AI model handles screenshots directly and **See screen** has not been turned on yet in the current session, the local `llama-server` starts without the vision projector (`mmproj`) loaded. Click the **👁 Eye** button (or press **`Ctrl+Alt+V`**) once to download/enable local vision support—after that, **Snap & Explain (`Ctrl+Alt+E`)** works even if you switch See screen back off. *(If you use a vision-capable Online API—or route screenshots through an online/external vision **Chain Model**—Snap & Explain works immediately without needing a local `mmproj`.)*
 
 ### Screen Vision says *"Paused for privacy"*
 Nova's **Privacy Guard** is ON by default and automatically pauses screen capture whenever a password manager (like 1Password, Bitwarden, KeePassXC, etc.) or a private browsing / sensitive window (`InPrivate`, `Incognito`, `.env`, `Password`, `2FA`) is in the foreground. Switch away from the sensitive window to resume, or edit the excluded lists in **Settings → Vision → Privacy guard**.

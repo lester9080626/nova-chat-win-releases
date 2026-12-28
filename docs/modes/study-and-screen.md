@@ -10,7 +10,7 @@
 
 | Tool | Behavior in Study & Screen |
 |---|---|
-| **Live Screen Vision (`Ctrl+Alt+V`) & Snap & Explain (`Ctrl+Alt+E`)** | **Automatic (Managed)** — Ready immediately! Defaults to **Live (On-Ask)** even if Vision was Off in other modes (you can still toggle it off/on with the **👁 Eye** button or switch to **Live Watch**), and **`Ctrl+Alt+E`** captures your screen for an instant step-by-step explanation. |
+| **Live Screen Vision (`Ctrl+Alt+V`) & Snap & Explain (`Ctrl+Alt+E`)** | **Automatic (Managed)** — Ready immediately! Defaults to **Live (On-Ask)** even if Vision was Off in other modes (you can still toggle it off/on with the **👁 Eye** button or switch to **Live Watch**), and **`Ctrl+Alt+E`** treats your screenshot as the prompt to solve or explain problems, exercises, and errors step by step. |
 | **Reference Files (`Settings → Files`)** | **Available** — Upload syllabi, lecture slides (`.pptx`), PDFs, Word notes, and study guides. |
 | **Quiz Me Flashcards (`/quiz`)** | **Available** — Generate flashcards from any Nova reply or uploaded file, and review them with smart **SM-2 spaced repetition**. |
 | **Quick Ask (`Ctrl+Alt+Q`)** | **Available** — Highlight any tough vocabulary word or paragraph on a webpage or PDF to get an instant plain-English explanation. |
@@ -30,7 +30,7 @@
    - *"Explain what this diagram shows in simple terms."*
    - *"Why is this Excel formula returning `#VALUE!`?"*
 4. **Reading tiny text, snipping a diagram, or pinning a problem:**
-   - **One-press Snap & Explain (`Ctrl+Alt+E`):** Press **`Ctrl+Alt+E`** from any app (or right-click the tray icon → **See screen ▸ Snap & Explain**) to capture your screen—or drag to snip if configured in **Settings → Vision**—and immediately get a step-by-step explanation without clearing anything you've started typing.
+   - **One-press Snap & Explain (`Ctrl+Alt+E`):** Press **`Ctrl+Alt+E`** from any app (or right-click the tray icon → **See screen ▸ Snap & Explain**) to capture your screen—or drag to snip if configured in **Settings → Vision**—and immediately solve or answer any visible question, problem, exercise, or error step by step without clearing anything you've started typing.
    - **Snip a specific region:** Right-click the tray icon → **See screen ▸ Snip screen region...** and drag around just the diagram, equation, or slide area you want Nova to inspect.
    - **Pin a slide while switching apps:** Right-click the tray icon → **See screen ▸ Pin current screen** so Nova keeps referencing that frame even after you open your notes (`📌 Screen pinned ×`).
    - **Paste or drop images directly:** Press **`Ctrl + V`** or drag up to **3 images** onto the message box to ask about screenshots or photos of handwritten notes.

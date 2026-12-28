@@ -1,6 +1,6 @@
 # Nova Chat for Windows — Complete User Guide
 
-> **Version:** v1.9.7 &nbsp;|&nbsp; **Platform:** Windows 10 & Windows 11 (64-bit) &nbsp;|&nbsp; **Owned by VLT**
+> **Version:** v2.0.0 &nbsp;|&nbsp; **Platform:** Windows 10 & Windows 11 (64-bit) &nbsp;|&nbsp; **Owned by VLT**
 
 Welcome to the official **Nova Chat** user documentation for Windows! Whether you just installed Nova Chat for the first time or want to master every one of its **11 App Modes**, this guide walks you through everything in plain, everyday language—no technical background required.
 
@@ -52,8 +52,8 @@ flowchart TD
 ### Start Here
 | Guide | What You'll Learn |
 |---|---|
-| **[Getting Started](getting-started.md)** | System requirements, downloading & installing (including Windows SmartScreen), first-time setup, and your first 5 minutes |
-| **[Everyday Basics](everyday-basics.md)** | Chat window anatomy, System Tray menu, Click-Through, Slide Hide/Show, Screen-Share Hiding, managing/searching/exporting chats, and Interactive Product Tours |
+| **[Getting Started](getting-started.md)** | System requirements, 5-step guided installer (with opt-in add-ons and SmartScreen steps), first-launch setup handoff, and your first 5 minutes |
+| **[Everyday Basics](everyday-basics.md)** | Redesigned v2.0.0 floating chat window (`Markdown \| Plain text` switch, code-block Copy chips, stacked reply arrows), System Tray menu, Click-Through, Slide Hide/Show, Screen-Share Hiding, managing/searching/exporting chats, and Interactive Product Tours |
 | **[Keyboard Shortcuts & Slash Commands](shortcuts-and-commands.md)** | Printable quick-reference cheat sheet of every global shortcut, in-window key, and `/command` |
 
 ### All 11 App Modes (Detailed Step-by-Step Guides)
@@ -76,9 +76,9 @@ Start with the **[App Modes Overview & Comparison Matrix](modes/README.md)**, or
 ### Cross-Mode Feature Deep Dives
 | Guide | What You'll Learn |
 |---|---|
-| **[AI Models & Model Chaining](features/ai-models-and-chaining.md)** | Using the local AI, connecting OpenAI / Claude / Gemini / OpenRouter / Groq, using Ollama or LM Studio, and chaining up to 7 models together |
+| **[AI Models & Model Chaining](features/ai-models-and-chaining.md)** | Using the local AI, connecting OpenAI / Claude / Gemini / OpenRouter / Groq, using Ollama or LM Studio, and chaining up to 7 models together (including automatic Chain Model vision routing) |
 | **[Speech, Captions & Read Aloud](features/speech-and-audio.md)** | Typing vs. Speech vs. Speech Only, listening to PC audio vs. microphone, Whisper model sizes, Custom Words, Smart Turn-Taking, Live Captions, and Read Replies Aloud (Windows voices & optional offline Kokoro AI neural voices) |
-| **[Live Screen Vision & Reference Files](features/screen-vision-and-files.md)** | One-press **Snap & Explain** (`Ctrl+Alt+E`), On-Ask vs. Live Watch, region snipping, pinned frames, image attachments, Capture method, local OS OCR, Privacy Guard, custom `mmproj`, adding PDFs/Office docs/notes, Source Budget, and per-model file permissions |
+| **[Live Screen Vision & Reference Files](features/screen-vision-and-files.md)** | Solve-first **Snap & Explain** (`Ctrl+Alt+E`), direct vision prompts, Chain Model vision routing, On-Ask vs. Live Watch, region snipping, pinned frames, image attachments, Capture method, local OS OCR, Privacy Guard, custom `mmproj`, adding PDFs/Office docs/notes, Source Budget, and per-model file permissions |
 
 ### Reference & Support
 | Guide | What You'll Learn |

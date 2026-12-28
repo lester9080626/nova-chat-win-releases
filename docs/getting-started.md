@@ -22,22 +22,30 @@ Every release on the [Nova Chat for Windows Releases page](https://github.com/le
 
 | Download File | Best For |
 |---|---|
-| **`NovaChat-<version>-win-x64-setup.exe`** *(Recommended)* | Everyday users. Installs cleanly for your Windows account only—**no administrator password required**—adds Start Menu shortcuts, an optional Desktop icon, and easy uninstall via Windows Settings. |
+| **`NovaChat-<version>-win-x64-setup.exe`** *(Recommended)* | Everyday users. Guided **5-step installer** supporting per-user install (no admin password needed) or all-users install, opt-in first-launch add-ons, Start Menu shortcuts, optional Desktop icon, and safe uninstall that keeps your chats & models by default. |
 | **`NovaChat-<version>-win-x64.zip`** *(Portable)* | Users who want to unzip into any folder and run `WinFormsApp1.exe` directly without running an installer. Keep all files in the folder together. |
 
-### Step-by-Step Installation (Installer)
+### Step-by-Step Installation (5-Step Installer)
 
-1. Download **`NovaChat-1.9.7-win-x64-setup.exe`** (or the latest version) from the Releases page.
+1. Download **`NovaChat-2.0.0-win-x64-setup.exe`** (or the latest version) from the Releases page.
 2. Double-click the downloaded `.exe` file.
 3. **If Windows SmartScreen appears ("Windows protected your PC"):**
    Nova Chat is an independent release and is not yet code-signed with a commercial Windows certificate, so Windows shows a standard warning on first run.
    - Click **More info** (small underlined link under the warning text).
    - Click **Run anyway**.
-4. Follow the short installer wizard:
-   - Choose whether you want a **Desktop shortcut**.
-   - Click **Install**, then **Finish** to launch Nova Chat.
+4. Walk through the **5-step guided installer**:
+   - **Welcome:** Overview of Nova Chat and confirmation that upgrades keep your existing chats, settings, and downloaded models intact.
+   - **License:** Plain-language End-User License Agreement & Privacy Summary.
+   - **Install Scope & Location:** Choose **Install for me only** (no administrator password required) or **Install for all users** (prompts for UAC admin approval), and pick your install folder.
+   - **Optional Add-Ons & Tasks:** All optional AI, neural voice, and speech add-ons start **unchecked by default** so minimal or Online API installs stay fast and lightweight. Check any add-ons you want queued automatically on first launch:
+     - **Local AI Engine — `llama.cpp`** (~35 MB, downloaded on first launch)
+     - **Default Local AI Model — `Gemma 4 E4B`** (~5 GB, downloaded on first launch; automatically selects Local AI Engine)
+     - **Kokoro-82M Neural Voice Pack — Read Aloud TTS** (~135 MB, downloaded on first launch)
+     - **Whisper Speech-to-Text Model — Small** (~190 MB, downloaded on first launch)
+     - **Optional tasks:** **Launch Nova Chat when I sign in** *(offered only on fresh installs so upgrades preserve your existing **Settings → System** choice)* and **Create a desktop shortcut**.
+   - **Summary & Install:** Review your choices, click **Install**, then **Finish** to launch Nova Chat.
 
-> **Run at startup:** On a fresh install, Nova Chat sets itself to launch automatically when you sign into Windows so it is always ready in your system tray. You can turn this off anytime in **Settings → System → Run Nova Chat at startup**.
+> **Run at startup:** You can change whether Nova Chat launches automatically when you sign into Windows anytime in **Settings → System → Run Nova Chat at startup**.
 
 ---
 
@@ -59,11 +67,12 @@ On a fresh install, the **Choose a Mode** window opens so you can pick the works
 
 ---
 
-## 4. First-Time AI Setup ("Welcome to Nova Chat")
+## 4. First-Launch Add-Ons & AI Setup
 
-The first time you open the chat window, Nova checks whether your local AI engine and model are installed. If not, the **Welcome to Nova Chat** setup window opens automatically.
+- **Minimal install (all optional add-ons unchecked):** Nova Chat opens **directly into the chat window** without nagging you with a 5 GB download popup on every launch. Whenever you're ready, open **Settings → AI model** to install the local model or connect an online AI provider (or install Kokoro voices / Whisper speech later in **Settings → Voice** or **Settings → Input**).
+- **Optional add-ons selected during install:** Nova Chat automatically opens a compact setup window on first launch to download only the add-ons you checked (`llama.cpp`, Gemma 4 E4B, Kokoro-82M, or Whisper) with full pause/resume support.
 
-You have **three choices**—pick the one that fits you best:
+If you open **Settings → AI model** (or trigger Local AI setup manually), the **Welcome to Nova Chat** setup window offers **three choices**—pick the one that fits you best:
 
 ### Option 1: Install the Private On-Device AI *(Default & Recommended for Offline Privacy)*
 Nova Chat installs two items automatically:

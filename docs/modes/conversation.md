@@ -49,7 +49,7 @@
    - When the other person speaks, the mic dot indicates active speech detection; when they pause, **Smart Turn-Taking (Balanced)** merges mid-sentence pauses and sends their full question to Nova automatically.
    - **Want to pause listening** during small talk? Press **`Ctrl+Alt+M`** (or click **🎤**).
 2. **Need Nova to see a shared slide, chart, or coding prompt?**
-   - Click the **👁 Eye** button next to the mic (or press **`Ctrl+Alt+V`**)—or press **`Ctrl+Alt+E`** (**Snap & Explain**) anytime for a one-press capture that automatically returns concise talking points for what's on screen without clearing your draft or stealing focus while Click-Through is on.
+   - Click the **👁 Eye** button next to the mic (or press **`Ctrl+Alt+V`**)—or press **`Ctrl+Alt+E`** (**Snap & Explain**) anytime for a one-press capture that directly solves or answers visible questions, coding tasks, or errors and returns concise talking points without clearing your draft or stealing focus while Click-Through is on.
    - Nova now sees both what the other person says **and** what's displayed on your screen! Start a typed question with **`/see`** to force attaching the screen, or use **See screen ▸ Snip screen region...** / **Pin current screen** to lock onto a specific slide or prompt.
    - *(Tip: In **Settings → Vision**, turning on **Active window only** focuses Nova sharply on your call or browser window, and **Privacy Guard** automatically pauses capture if you open a password manager or private window.)*
 3. **Click right through Nova:** Tap **`Alt`** to turn on **Click-through** so you can click Zoom/Teams controls, scroll slides, or type notes behind Nova while glancing at its talking points.

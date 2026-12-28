@@ -87,6 +87,13 @@ In **Settings → AI model → More models (optional)**, pick how data flows bet
 6. Click **Add model**, then click **Save** at the bottom of Settings.
 7. Use **Edit** or **Remove** anytime to tweak your chain.
 
+### How Screen Vision Works With Model Chaining
+When you have one or more chained models configured, Nova automatically routes visual inputs smartly:
+- **Entry-stage vision routing:** Screenshots and images from **Live (On-Ask)**, `/see`, pasted/dropped images, pinned screens, region snips, and **Snap & Explain** are sent directly to the **first (furthest upstream) chain model** (the last model you added). That model extracts visual findings and passes them cleanly down the chain to your **Base model** without uploading duplicate images at every step.
+- **Automatic fallback:** If the entry chain model does not support images, Nova retries that stage as text-only and automatically falls back to sending the screenshot to your Base model.
+- **No unnecessary local `mmproj` download:** If your Base model runs locally on your PC behind an online or external vision-capable entry chain model, you don't need to download the ~945 MB local `mmproj` projector just for On-Ask Vision or Snap & Explain. *(If you later remove your chain models while **See screen** is on, Nova loads local vision automatically.)*
+- **Live Watch stays fast:** Proactive **Live Watch** checks always go directly to your Base model, and setups without chain models send all screenshots directly to your Base model as before.
+
 ### 3 Practical Recipes for Non-Technical Users
 - **Foreign-Language Helper:** Add a helper model with instructions *"Translate the user's message into clear English"* → let your Base model answer warmly in your preferred language.
 - **Built-In Fact-Checker / Critic:** Add a helper model with instructions *"Critique the user's draft for unclear logic, missing data, or harsh tone. Output bullet notes only."* → Base model rewrites the draft cleanly using those notes.

@@ -16,7 +16,7 @@ Keep this page handy as your quick-reference cheat sheet. Every global shortcut 
 | **Next Reply** | **`Shift + Down`** | All modes *(when chat is visible & has newer replies)* | Steps forward to the next reply in the current chat |
 | **Microphone (Listen On/Off)** | **`Ctrl + Alt + M`** | Speech-enabled modes *(when Input ≠ Typing)* | Starts or stops Whisper listening (PC audio or microphone) |
 | **See Screen (Live Vision)** | **`Ctrl + Alt + V`** | Vision-enabled modes | Toggles Live Screen Vision between Off and Live (On-Ask) |
-| **Snap & Explain** | **`Ctrl + Alt + E`** | Vision-enabled modes *(works even when See Screen is Off)* | Captures your screen (instantly or via drag-to-snip) and immediately asks Nova to explain it without changing your See Screen mode or clearing your typed draft |
+| **Snap & Explain** | **`Ctrl + Alt + E`** | Vision-enabled modes *(works even when See Screen is Off)* | Captures your screen (instantly or via drag-to-snip) and immediately asks Nova to solve or explain what is on screen without changing your See Screen mode or clearing your typed draft |
 | **Focus Buddy (Start/Stop)** | **`Ctrl + Alt + F`** | Focus-enabled modes | Starts or stops a timed Focus Buddy session |
 | **Quick Ask** | **`Ctrl + Alt + Q`** | Quick Ask-enabled modes *(while in another app)* | Sends your currently highlighted text to Nova with your default preset (preserves your clipboard) |
 | **Stop Speaking** | **`Ctrl + Alt + S`** | Read Aloud-enabled modes *(while Nova is speaking)* | Immediately stops Read Replies Aloud |
